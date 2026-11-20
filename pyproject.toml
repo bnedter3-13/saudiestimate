@@ -7,10 +7,17 @@ name = "saudiestimate"
 version = "0.1.0"
 description = "ML estimate of fair Saudi property prices from MOJ open sale-transaction data"
 requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy>=2",
+    "pandas>=3",
+    "pyarrow>=26",
+    "pydantic-settings>=2",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src"]
 addopts = "-ra"

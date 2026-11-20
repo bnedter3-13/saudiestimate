@@ -1,0 +1,602 @@
+{
+  "freeze_id": "chrono-area-2024q3-2026q2",
+  "status": "frozen",
+  "frozen_on": "2026-11-20",
+  "selected_model": "area_hierarchical",
+  "comparators": [
+    "national",
+    "hierarchical"
+  ],
+  "train_periods": [
+    "2024-Q3",
+    "2024-Q4",
+    "2025-Q1",
+    "2025-Q2",
+    "2025-Q3",
+    "2025-Q4",
+    "2026-Q1",
+    "2026-Q2"
+  ],
+  "holdout_period": "2026-Q3",
+  "holdout_read_during_freeze": false,
+  "experiment": {
+    "id": "chrono-2024q3-2026q2",
+    "selection": {
+      "rule": "lowest mean development primary MdAPE; ties within 0.1 pp go to the simpler model",
+      "selected": "area_hierarchical",
+      "decided_before_validation": true,
+      "mean_primary_mdape": {
+        "national": 0.7185400176074527,
+        "hierarchical": 0.285291911023744,
+        "area_hierarchical": 0.2616004762254046
+      }
+    },
+    "files_sha256": {
+      "protocol.md": "84aa878cc70e57ea223d534c48bc30720c405dacbf18aac3e72af0b6e907b0a1",
+      "selection.json": "b91e76e0860c80fcc653a3e41e4cd2d3dad8d57b8d2077c8b8fd6523c0c0b758",
+      "results.json": "4aed9b0f106e160352458ef3e72659591c64ecf32971dfc8cb563b0ef048eefc",
+      "manifest.json": "7ec03c0d38730776b3dd3b5cd8c70c8f32d00a874708424d60782d1cdbe730f9",
+      "validation_by_region.csv": "68e483fdd79a7d985de61427f63a08fc1b26993de0b26c4116a3001e849a3a6d",
+      "validation_by_area_band.csv": "5f3cb7a847751d060f605a3fc42ba46a87d6fd65066d309e072c70b1c84acde4"
+    }
+  },
+  "inputs": {
+    "2024-Q3": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/b6ee330e-9bb0-4174-ad94-42dd27faadf0/resources/ae3adc2d-63d8-45f1-bc91-67509b5ce3a3/download",
+      "raw_file": "MOJ-Sales-2024-Q3.csv",
+      "raw_sha256": "ebe150d3fca4dd43e69e3e5825182dc0c2378ea0abbdbb540b63985d9f1eac83",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2024_q3.parquet",
+      "processed_sha256": "cb0d744763848061b3ebae8d6995fb6c7ef7d18ebb18f8399bc54f21cdf5a284",
+      "summary_sha256": "f2f95ce4e62bfabc9ecae7801d09c1998c5179f77d92b59d2008363d0cd2b3b4",
+      "source_rows": 69021,
+      "blank_rows": 1,
+      "non_blank": 69020,
+      "training_eligible": 58392,
+      "primary_eval": 60993,
+      "filtered_eval": 58392,
+      "date_min": "2024-07-01",
+      "date_max": "2024-09-30"
+    },
+    "2024-Q4": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/65b73189-cd27-4afa-9afd-b3a62ccdafaa/resources/03a04085-293a-4c7a-af05-93cabc3d4e0e/download",
+      "raw_file": "MOJ-Sales-2024-Q4.csv",
+      "raw_sha256": "f7a12d5d4708566af287bde6cb0f9b34076da9b72cfcf7d36ec4286c6638c9bd",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2024_q4.parquet",
+      "processed_sha256": "680064423b49fd5649e34efb8c162197e094376974bc62b41e8b6446bfb7b017",
+      "summary_sha256": "08262cf7ba4ff6f8e3bb47e8a7a46ac1ff08685ba11bffc5553d369d15817109",
+      "source_rows": 72939,
+      "blank_rows": 1,
+      "non_blank": 72938,
+      "training_eligible": 63053,
+      "primary_eval": 65442,
+      "filtered_eval": 63053,
+      "date_min": "2024-10-01",
+      "date_max": "2024-12-31"
+    },
+    "2025-Q1": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/0fd9a088-8bd9-4d8a-8d69-63eac103238d/resources/5121cedb-4ce3-4628-b09f-d53b1d651471/download",
+      "raw_file": "MOJ-Sales-2025-Q1.csv",
+      "raw_sha256": "1791ffb992ba7790b8ff541c6adc52b70b1fa5e0bdbe95a480e228e25b0b4f79",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2025_q1.parquet",
+      "processed_sha256": "fe85d4ad02cab129bc2928454312f20704326146bd05f4aeedf9fb6e58ee59ae",
+      "summary_sha256": "6d3cc2595c286c5503893d74bd0674dec095eadbe5bca1d7ab54f6cb7eb26e7c",
+      "source_rows": 65729,
+      "blank_rows": 1,
+      "non_blank": 65728,
+      "training_eligible": 55795,
+      "primary_eval": 58973,
+      "filtered_eval": 55795,
+      "date_min": "2025-01-01",
+      "date_max": "2025-03-31"
+    },
+    "2025-Q2": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/ad218919-2014-4917-a85d-d4ec1a43c050/resources/99eb8144-610d-4460-9d4d-54372a659c23/download",
+      "raw_file": "MOJ-Sales-2025-Q2.csv",
+      "raw_sha256": "de0d53a171a05f4af6a15817df15b3239e1f5d337fedf44c80af76d2ff828b97",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2025_q2.parquet",
+      "processed_sha256": "7cf7c8ee451c4b0d6170276db549509eadea05d8935bf9e8b3ee372ae362d18f",
+      "summary_sha256": "7c040a99dcc6055bf06fa243678785a4cbcb719ab4a991444c27cb56139cd933",
+      "source_rows": 42518,
+      "blank_rows": 0,
+      "non_blank": 42518,
+      "training_eligible": 37130,
+      "primary_eval": 38282,
+      "filtered_eval": 37130,
+      "date_min": "2025-04-01",
+      "date_max": "2025-06-30"
+    },
+    "2025-Q3": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/5948497a-d84f-45a4-944c-50c59cff9629/resources/0c60620f-fc62-4994-8bbb-b25bc79ee74a/download",
+      "raw_file": "MOJ-Sales-2025-Q3.csv",
+      "raw_sha256": "37388aebd1bdb7e31d80c6316867c3ba04121fb70deefd5c310aa6397b2dee5a",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2025_q3.parquet",
+      "processed_sha256": "bbbce30fe4acbdcdf863ab72bb4764d6b3d9dd8a281e36efb2dbe78bcd147d85",
+      "summary_sha256": "10e3e334751ae7fc637a406404553e3a11e2b4c1ff0239e121e80a5c251be07e",
+      "source_rows": 48820,
+      "blank_rows": 0,
+      "non_blank": 48820,
+      "training_eligible": 41587,
+      "primary_eval": 44016,
+      "filtered_eval": 41587,
+      "date_min": "2025-07-01",
+      "date_max": "2025-09-30"
+    },
+    "2025-Q4": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/596f7335-afa5-4cb3-80a3-a1a67b947c35/resources/ce73fbce-c63b-409a-9562-68324ec8e51c/download",
+      "raw_file": "MOJ-Sales-2025-Q4.csv",
+      "raw_sha256": "0af69b0962325d60fa2990fea45c525a9cc3ef68d4b9c5ef2c19b611d39d49a1",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2025_q4.parquet",
+      "processed_sha256": "84cfbe14df3312a3ff3cf30a485785f2ae3683524d3e8283783f40260a21bbba",
+      "summary_sha256": "6896d6fe414da7ac38c03f5857287aec0d2b2fb3df7463ec770ca8e9817cdfaf",
+      "source_rows": 44490,
+      "blank_rows": 0,
+      "non_blank": 44490,
+      "training_eligible": 38973,
+      "primary_eval": 40232,
+      "filtered_eval": 38973,
+      "date_min": "2025-10-01",
+      "date_max": "2025-12-31"
+    },
+    "2026-Q1": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/543ceeeb-4c3d-410e-a43a-dd2bdef1ab3c/resources/25824f74-127d-4798-9c2b-4bda4c62a53c/download",
+      "raw_file": "MOJ-Sales-2026-Q1.csv",
+      "raw_sha256": "db1f89126a918b6524a393389dde89c3b88a967733b4f2bca56d440efba0b444",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2026_q1.parquet",
+      "processed_sha256": "0e940032da21be0b84206f3d65bdb0ef5eda738e86a2dcf2fbf32642dc0a61d5",
+      "summary_sha256": "f3805b2498c5097ead4e7b88e4df9fe71956f787facc7dcd4f78f5922133b429",
+      "source_rows": 32587,
+      "blank_rows": 1,
+      "non_blank": 32586,
+      "training_eligible": 28492,
+      "primary_eval": 29386,
+      "filtered_eval": 28492,
+      "date_min": "2026-01-01",
+      "date_max": "2026-03-31"
+    },
+    "2026-Q2": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/34e1da80-d4cd-4d65-bdc8-a8d48a7e7ee2/resources/64f2ef20-70e5-4efd-8c91-bcd07136c370/download",
+      "raw_file": "MOJ-Sales-2026-Q2.csv",
+      "raw_sha256": "83a2f1d8a6b867eb1734f4d3c6ef68a9a4d400dda06a46d7a379309c53b9f1e4",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2026_q2.parquet",
+      "processed_sha256": "4361841d99caf87add63756c614516f73bbc5d6e2b56bc533a10a3c6aba7633b",
+      "summary_sha256": "3937ed3f368f1ab8e5f640b2c2e286fa52cfcd18f53c7a74153b9964a49f4050",
+      "source_rows": 34664,
+      "blank_rows": 0,
+      "non_blank": 34664,
+      "training_eligible": 30509,
+      "primary_eval": 31416,
+      "filtered_eval": 30509,
+      "date_min": "2026-04-01",
+      "date_max": "2026-06-30"
+    }
+  },
+  "training_rows_total": 353931,
+  "raw_dir": "/Users/bk/saudiestimate/data/raw",
+  "rules": {
+    "model": "district × area-band median ahead of the hierarchical fallback",
+    "baseline_rules": {
+      "levels": [
+        "district",
+        "city",
+        "region",
+        "national"
+      ],
+      "min_sales": 10,
+      "skip_unknown_district": true,
+      "classes": [
+        "residential"
+      ]
+    },
+    "area_bins_m2": [
+      0,
+      100,
+      200,
+      400,
+      800,
+      1600,
+      "inf"
+    ],
+    "area_band_labels": {
+      "0": "<100",
+      "1": "100–199",
+      "2": "200–399",
+      "3": "400–799",
+      "4": "800–1,599",
+      "5": "≥1,600"
+    },
+    "area_lookup_keys": [
+      "property_class",
+      "region_key",
+      "city_key",
+      "district_key",
+      "area_band"
+    ],
+    "area_lookup_min_sales": 10,
+    "area_lookup_skips_unknown_district": true,
+    "fallback": "district×area band → district → city → region → national (first group with ≥10 training sales)",
+    "features": [
+      "property_class",
+      "region_key",
+      "city_key",
+      "district_key",
+      "flag_district_unknown",
+      "area_m2"
+    ],
+    "training_columns_extra": [
+      "price_per_m2",
+      "is_training_eligible",
+      "property_count"
+    ],
+    "forbidden_quarter_specific_fields": [
+      "property_type_ar",
+      "plan_ar",
+      "parcel_ar",
+      "source_district_ar",
+      "reported_price_per_m2_raw"
+    ],
+    "cohorts": {
+      "training": "is_training_eligible",
+      "primary": "is_evaluation_eligible",
+      "filtered": "is_training_eligible",
+      "scope": "property_count == 1, class residential, price_per_m2 > 0"
+    },
+    "ingestion_thresholds": {
+      "price_floor": 5000,
+      "price_extreme": 100000000,
+      "area_tiny": 50,
+      "area_huge": 1000000,
+      "ppm_low": 10,
+      "ppm_high": 50000,
+      "bulk_cluster_min_rows": 20
+    },
+    "flag_policy": [
+      {
+        "flag": "flag_blank_row",
+        "excludes_training": true,
+        "excludes_evaluation": true
+      },
+      {
+        "flag": "flag_malformed_row",
+        "excludes_training": true,
+        "excludes_evaluation": true
+      },
+      {
+        "flag": "flag_missing_value",
+        "excludes_training": true,
+        "excludes_evaluation": true
+      },
+      {
+        "flag": "flag_invalid_date",
+        "excludes_training": true,
+        "excludes_evaluation": true
+      },
+      {
+        "flag": "flag_date_outside_period",
+        "excludes_training": true,
+        "excludes_evaluation": true
+      },
+      {
+        "flag": "flag_invalid_hijri_date",
+        "excludes_training": true,
+        "excludes_evaluation": true
+      },
+      {
+        "flag": "flag_invalid_price",
+        "excludes_training": true,
+        "excludes_evaluation": true
+      },
+      {
+        "flag": "flag_invalid_area",
+        "excludes_training": true,
+        "excludes_evaluation": true
+      },
+      {
+        "flag": "flag_invalid_property_count",
+        "excludes_training": true,
+        "excludes_evaluation": true
+      },
+      {
+        "flag": "flag_unknown_class",
+        "excludes_training": true,
+        "excludes_evaluation": true
+      },
+      {
+        "flag": "flag_duplicate_reference",
+        "excludes_training": true,
+        "excludes_evaluation": true
+      },
+      {
+        "flag": "flag_multi_property",
+        "excludes_training": true,
+        "excludes_evaluation": true
+      },
+      {
+        "flag": "flag_bulk_cluster",
+        "excludes_training": true,
+        "excludes_evaluation": false
+      },
+      {
+        "flag": "flag_price_at_floor",
+        "excludes_training": true,
+        "excludes_evaluation": false
+      },
+      {
+        "flag": "flag_price_extreme",
+        "excludes_training": true,
+        "excludes_evaluation": false
+      },
+      {
+        "flag": "flag_area_tiny",
+        "excludes_training": true,
+        "excludes_evaluation": false
+      },
+      {
+        "flag": "flag_area_huge",
+        "excludes_training": true,
+        "excludes_evaluation": false
+      },
+      {
+        "flag": "flag_ppm_low",
+        "excludes_training": true,
+        "excludes_evaluation": false
+      },
+      {
+        "flag": "flag_ppm_high",
+        "excludes_training": true,
+        "excludes_evaluation": false
+      },
+      {
+        "flag": "flag_repeated_row",
+        "excludes_training": false,
+        "excludes_evaluation": false
+      },
+      {
+        "flag": "flag_district_unknown",
+        "excludes_training": false,
+        "excludes_evaluation": false
+      },
+      {
+        "flag": "flag_district_city_mismatch",
+        "excludes_training": false,
+        "excludes_evaluation": false
+      }
+    ],
+    "pooling": "training quarters pooled; every sale weighted equally; no time adjustment"
+  },
+  "artifacts": {
+    "area_hierarchical_base.csv": {
+      "file": "models/frozen/chrono-area-2024q3-2026q2/area_hierarchical_base.csv",
+      "sha256": "5c4611c3d43b11677b821d8870f9abd6dbe4df486ee90a42dddbf9807acf1426",
+      "bytes": 285228
+    },
+    "area_hierarchical_district_area.csv": {
+      "file": "models/frozen/chrono-area-2024q3-2026q2/area_hierarchical_district_area.csv",
+      "sha256": "b9e1191056cf49ad443353af25c7bd90e1bc5123aad65c97def575f40282d6da",
+      "bytes": 387336
+    },
+    "comparator_national.csv": {
+      "file": "models/frozen/chrono-area-2024q3-2026q2/comparator_national.csv",
+      "sha256": "91268520219ec1aee1bd83354053227204eb2ce261ead6dc7ba19f502a22da46",
+      "bytes": 123
+    },
+    "comparator_hierarchical.csv": {
+      "file": "models/frozen/chrono-area-2024q3-2026q2/comparator_hierarchical.csv",
+      "sha256": "5c4611c3d43b11677b821d8870f9abd6dbe4df486ee90a42dddbf9807acf1426",
+      "bytes": 285228
+    }
+  },
+  "artifact_groups": {
+    "district_area": 4227,
+    "base_district": 2680,
+    "base_city": 152,
+    "base_region": 13,
+    "base_national": 1
+  },
+  "code_sha256": {
+    "src/saudiestimate/arabic.py": "56c6692410276a521e1f8f088a143f1256870e4c047bb1c967762249faff53d0",
+    "src/saudiestimate/config.py": "94631c382f275c2881f5de7309a54a72a5f07ac3e46113599688bb87ef77dc57",
+    "src/saudiestimate/ingest_v2.py": "932855eb4a8068726dc382b247b6a2df721ede964396c211d15e4bc8aa3d9d6b",
+    "src/saudiestimate/baseline.py": "7340a0e06a10e2285fd443cdc02aa004ba5767a56bbbfbd2d1c8a2cc3b10b799",
+    "src/saudiestimate/area_baseline.py": "20da2ea32475cbdf3e3b08d771ec11c2a5f863725ddcd6eefdf3ef0f4f52b0de",
+    "src/saudiestimate/chrono_experiment.py": "be0e6c3d287d4862712a0aec06ca55bb58639b71eda8ed761dd061402d3705c5",
+    "src/saudiestimate/chrono_freeze.py": "27270c349db03c1b15ba6a13d503e0a73789cedbc6ae16c36f53b4f556ec366e",
+    "src/saudiestimate/chrono_holdout.py": "926f06c8c0563e0af4b4d26b7ea97d79e74c75c23a2a695a2c065a9b21489c3e"
+  },
+  "environment": {
+    "python": "3.11.7",
+    "pandas": "3.1.0",
+    "numpy": "2.4.6",
+    "pyarrow": "26.0.0"
+  },
+  "holdout_source": {
+    "raw_file": "MOJ-Sales-2026-Q3.csv",
+    "official_record": "/Users/bk/Documents/Codex/2026-11-18/referenced-chatgpt-conversation-this-is-an/outputs/official-2026-q2-q3-verification.json",
+    "official_record_sha256": "8022a09dcff078e980dac9081e75460f006da1331eaa2c81d38977d5e599074a",
+    "rule": "the raw file's SHA-256 must equal the official record's value for this quarter AND the value given on the command line; checked before the quarter is parsed"
+  },
+  "evaluation_plan": {
+    "cohorts": [
+      "primary (headline)",
+      "filtered (secondary)"
+    ],
+    "headline_metrics": {
+      "coverage": "share of cohort sales that received an estimate",
+      "mdape": "median of |estimate / actual − 1| over estimated sales",
+      "within_20pct": "share of estimated sales with |estimate / actual − 1| ≤ 0.20",
+      "median_pct_error": "median of (estimate / actual − 1); positive = estimates too high"
+    },
+    "secondary_metrics": {
+      "within_10pct": "share of estimated sales with |estimate / actual − 1| ≤ 0.10"
+    },
+    "breakdowns": [
+      "region",
+      "area band",
+      "fallback level",
+      "city (≥300 primary sales; all in CSV)"
+    ],
+    "comparators": "national and hierarchical, fit on the same frozen training data; reported, never used to choose",
+    "twins": "identical (region, city, district, class, count, price, area) to a training-eligible sale in 2026-Q2 / any training quarter; diagnostic only",
+    "bootstrap": {
+      "reps": 1000,
+      "seed": 20261120,
+      "clusters": "(region, city, district)",
+      "statistics": "MdAPE per model and selected minus each comparator"
+    },
+    "outputs": {
+      "report": "reports/freezes/chrono-area-2024q3-2026q2/holdout-2026-q3.md",
+      "results": "reports/freezes/chrono-area-2024q3-2026q2/holdout-2026-q3.json",
+      "claim": "reports/freezes/chrono-area-2024q3-2026q2/holdout-2026-q3.claim.json",
+      "tables": "reports/freezes/chrono-area-2024q3-2026q2/holdout-2026-q3/",
+      "processed": "data/processed/holdout/moj_sales_2026_q3.parquet"
+    },
+    "reporting_rule": "report every metric as observed; no change to the model, rules or cohorts after the holdout is read; the holdout is evaluated once"
+  },
+  "known_limitations": {
+    "riyadh_volume": [
+      {
+        "period": "2024-Q3",
+        "primary_sales": 60993,
+        "riyadh_region_sales": 24016,
+        "riyadh_region_share": 0.3938,
+        "riyadh_city_sales": 18829
+      },
+      {
+        "period": "2024-Q4",
+        "primary_sales": 65442,
+        "riyadh_region_sales": 24700,
+        "riyadh_region_share": 0.3774,
+        "riyadh_city_sales": 18245
+      },
+      {
+        "period": "2025-Q1",
+        "primary_sales": 58973,
+        "riyadh_region_sales": 20377,
+        "riyadh_region_share": 0.3455,
+        "riyadh_city_sales": 14425
+      },
+      {
+        "period": "2025-Q2",
+        "primary_sales": 38282,
+        "riyadh_region_sales": 8669,
+        "riyadh_region_share": 0.2265,
+        "riyadh_city_sales": 5768
+      },
+      {
+        "period": "2025-Q3",
+        "primary_sales": 44016,
+        "riyadh_region_sales": 9880,
+        "riyadh_region_share": 0.2245,
+        "riyadh_city_sales": 6681
+      },
+      {
+        "period": "2025-Q4",
+        "primary_sales": 40232,
+        "riyadh_region_sales": 7008,
+        "riyadh_region_share": 0.1742,
+        "riyadh_city_sales": 4321
+      },
+      {
+        "period": "2026-Q1",
+        "primary_sales": 29386,
+        "riyadh_region_sales": 4585,
+        "riyadh_region_share": 0.156,
+        "riyadh_city_sales": 2563
+      },
+      {
+        "period": "2026-Q2",
+        "primary_sales": 31416,
+        "riyadh_region_sales": 3750,
+        "riyadh_region_share": 0.1194,
+        "riyadh_city_sales": 1480
+      }
+    ],
+    "experiment_weak_spots": {
+      "source": "reports/experiments/chrono-2024q3-2026q2 (2026-Q2 validation, model fit on 2024-Q3..2026-Q1)",
+      "regions_mdape_at_least_45pct": [
+        {
+          "region": "منطقة الجوف",
+          "sales": 520,
+          "mdape": 0.730762,
+          "median_signed_error": -0.0835381
+        },
+        {
+          "region": "منطقة الحدود الشمالية",
+          "sales": 512,
+          "mdape": 0.707922,
+          "median_signed_error": 0.00695494
+        },
+        {
+          "region": "منطقة الباحة",
+          "sales": 210,
+          "mdape": 0.593811,
+          "median_signed_error": 0.0959393
+        },
+        {
+          "region": "منطقة نجران",
+          "sales": 613,
+          "mdape": 0.529268,
+          "median_signed_error": 0.0
+        },
+        {
+          "region": "منطقة جازان",
+          "sales": 1128,
+          "mdape": 0.502585,
+          "median_signed_error": -0.01
+        },
+        {
+          "region": "منطقة عسير",
+          "sales": 2454,
+          "mdape": 0.491413,
+          "median_signed_error": -0.123339
+        }
+      ],
+      "area_bands": [
+        {
+          "band": "<100",
+          "sales": 1176,
+          "mdape": 0.331857,
+          "median_signed_error": -0.146992
+        },
+        {
+          "band": "100–199",
+          "sales": 4986,
+          "mdape": 0.193601,
+          "median_signed_error": -0.054757
+        },
+        {
+          "band": "200–399",
+          "sales": 8488,
+          "mdape": 0.328836,
+          "median_signed_error": 0.0
+        },
+        {
+          "band": "400–799",
+          "sales": 13410,
+          "mdape": 0.354883,
+          "median_signed_error": 0.014923
+        },
+        {
+          "band": "800–1,599",
+          "sales": 2726,
+          "mdape": 0.309525,
+          "median_signed_error": 0.0588118
+        },
+        {
+          "band": "≥1,600",
+          "sales": 630,
+          "mdape": 0.762681,
+          "median_signed_error": 0.600002
+        }
+      ]
+    },
+    "statement": "Riyadh primary sales fall sharply across the training period. The cause is unknown and the data are not altered. Weak results in some regions and for large plots are documented, not corrected."
+  }
+}

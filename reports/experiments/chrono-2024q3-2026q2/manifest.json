@@ -1,0 +1,94 @@
+{
+  "experiment": "chrono-2024q3-2026q2",
+  "run_date": "2026-11-20",
+  "protocol_sha256": "84aa878cc70e57ea223d534c48bc30720c405dacbf18aac3e72af0b6e907b0a1",
+  "inputs": {
+    "2024-Q3": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/b6ee330e-9bb0-4174-ad94-42dd27faadf0/resources/ae3adc2d-63d8-45f1-bc91-67509b5ce3a3/download",
+      "raw_sha256": "ebe150d3fca4dd43e69e3e5825182dc0c2378ea0abbdbb540b63985d9f1eac83",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2024_q3.parquet",
+      "processed_sha256": "cb0d744763848061b3ebae8d6995fb6c7ef7d18ebb18f8399bc54f21cdf5a284"
+    },
+    "2024-Q4": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/65b73189-cd27-4afa-9afd-b3a62ccdafaa/resources/03a04085-293a-4c7a-af05-93cabc3d4e0e/download",
+      "raw_sha256": "f7a12d5d4708566af287bde6cb0f9b34076da9b72cfcf7d36ec4286c6638c9bd",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2024_q4.parquet",
+      "processed_sha256": "680064423b49fd5649e34efb8c162197e094376974bc62b41e8b6446bfb7b017"
+    },
+    "2025-Q1": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/0fd9a088-8bd9-4d8a-8d69-63eac103238d/resources/5121cedb-4ce3-4628-b09f-d53b1d651471/download",
+      "raw_sha256": "1791ffb992ba7790b8ff541c6adc52b70b1fa5e0bdbe95a480e228e25b0b4f79",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2025_q1.parquet",
+      "processed_sha256": "fe85d4ad02cab129bc2928454312f20704326146bd05f4aeedf9fb6e58ee59ae"
+    },
+    "2025-Q2": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/ad218919-2014-4917-a85d-d4ec1a43c050/resources/99eb8144-610d-4460-9d4d-54372a659c23/download",
+      "raw_sha256": "de0d53a171a05f4af6a15817df15b3239e1f5d337fedf44c80af76d2ff828b97",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2025_q2.parquet",
+      "processed_sha256": "7cf7c8ee451c4b0d6170276db549509eadea05d8935bf9e8b3ee372ae362d18f"
+    },
+    "2025-Q3": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/5948497a-d84f-45a4-944c-50c59cff9629/resources/0c60620f-fc62-4994-8bbb-b25bc79ee74a/download",
+      "raw_sha256": "37388aebd1bdb7e31d80c6316867c3ba04121fb70deefd5c310aa6397b2dee5a",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2025_q3.parquet",
+      "processed_sha256": "bbbce30fe4acbdcdf863ab72bb4764d6b3d9dd8a281e36efb2dbe78bcd147d85"
+    },
+    "2025-Q4": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/596f7335-afa5-4cb3-80a3-a1a67b947c35/resources/ce73fbce-c63b-409a-9562-68324ec8e51c/download",
+      "raw_sha256": "0af69b0962325d60fa2990fea45c525a9cc3ef68d4b9c5ef2c19b611d39d49a1",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2025_q4.parquet",
+      "processed_sha256": "84cfbe14df3312a3ff3cf30a485785f2ae3683524d3e8283783f40260a21bbba"
+    },
+    "2026-Q1": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/543ceeeb-4c3d-410e-a43a-dd2bdef1ab3c/resources/25824f74-127d-4798-9c2b-4bda4c62a53c/download",
+      "raw_sha256": "db1f89126a918b6524a393389dde89c3b88a967733b4f2bca56d440efba0b444",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2026_q1.parquet",
+      "processed_sha256": "0e940032da21be0b84206f3d65bdb0ef5eda738e86a2dcf2fbf32642dc0a61d5"
+    },
+    "2026-Q2": {
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/34e1da80-d4cd-4d65-bdc8-a8d48a7e7ee2/resources/64f2ef20-70e5-4efd-8c91-bcd07136c370/download",
+      "raw_sha256": "83a2f1d8a6b867eb1734f4d3c6ef68a9a4d400dda06a46d7a379309c53b9f1e4",
+      "raw_rehashed_and_matched": true,
+      "processed_file": "data/processed/v2/moj_sales_2026_q2.parquet",
+      "processed_sha256": "4361841d99caf87add63756c614516f73bbc5d6e2b56bc533a10a3c6aba7633b"
+    }
+  },
+  "code_sha256": {
+    "src/saudiestimate/chrono_experiment.py": "be0e6c3d287d4862712a0aec06ca55bb58639b71eda8ed761dd061402d3705c5",
+    "src/saudiestimate/baseline.py": "7340a0e06a10e2285fd443cdc02aa004ba5767a56bbbfbd2d1c8a2cc3b10b799",
+    "src/saudiestimate/area_baseline.py": "20da2ea32475cbdf3e3b08d771ec11c2a5f863725ddcd6eefdf3ef0f4f52b0de",
+    "src/saudiestimate/arabic.py": "56c6692410276a521e1f8f088a143f1256870e4c047bb1c967762249faff53d0",
+    "src/saudiestimate/config.py": "94631c382f275c2881f5de7309a54a72a5f07ac3e46113599688bb87ef77dc57",
+    "src/saudiestimate/ingest.py": "bffd358bbe6b04a6ae9d8c1eb8331e3af07b0d14bb62bd727fd5bb5b276b6549",
+    "src/saudiestimate/ingest_v2.py": "932855eb4a8068726dc382b247b6a2df721ede964396c211d15e4bc8aa3d9d6b"
+  },
+  "lookup_sha256_validation_fit": {
+    "national": "ad5faa5ef4e3eb90096426b270900d82280b629fb30917694562249ebd65b296",
+    "hierarchical": "307e5e5f92ad005618559ad2bf9f2b13f95711e1bec12e62b6e74159984a9d24",
+    "area_hierarchical_base": "307e5e5f92ad005618559ad2bf9f2b13f95711e1bec12e62b6e74159984a9d24",
+    "area_hierarchical_district_area": "c0fd891b5a2631b8326a3f5c1977a4d638b0d2dbc7df480382a0efcac12c8f21"
+  },
+  "outputs_sha256": {
+    "development_folds.csv": "e9bec9ed261a3e5409398ff92ee963cf736e9f16f4caa95e7ea2d73fcc111686",
+    "protocol.md": "84aa878cc70e57ea223d534c48bc30720c405dacbf18aac3e72af0b6e907b0a1",
+    "report.md": "9a090a55864682f585bdaa931a4c1fdc41e7bb708b395f36714fc23cf31f9cff",
+    "results.json": "4aed9b0f106e160352458ef3e72659591c64ecf32971dfc8cb563b0ef048eefc",
+    "selection.json": "b91e76e0860c80fcc653a3e41e4cd2d3dad8d57b8d2077c8b8fd6523c0c0b758",
+    "validation_by_area_band.csv": "5f3cb7a847751d060f605a3fc42ba46a87d6fd65066d309e072c70b1c84acde4",
+    "validation_by_city.csv": "0461f4fa0ad4df03a52529a3e485ff02acb41d00f35788b5b7713f69d5f44008",
+    "validation_by_level.csv": "ac407499387cb4c8f69779fcfba0a21c66c7c776260c86774f388ab42deab416",
+    "validation_by_region.csv": "68e483fdd79a7d985de61427f63a08fc1b26993de0b26c4116a3001e849a3a6d"
+  },
+  "environment": {
+    "python": "3.11.7",
+    "pandas": "3.1.0",
+    "numpy": "2.4.6"
+  }
+}

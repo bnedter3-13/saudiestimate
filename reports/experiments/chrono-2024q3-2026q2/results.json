@@ -1,0 +1,987 @@
+{
+  "experiment": "chrono-2024q3-2026q2",
+  "dev_periods": [
+    "2024-Q3",
+    "2024-Q4",
+    "2025-Q1",
+    "2025-Q2",
+    "2025-Q3",
+    "2025-Q4",
+    "2026-Q1"
+  ],
+  "validation_period": "2026-Q2",
+  "reserved_holdout_not_read": "2026-Q3",
+  "quarters": {
+    "2024-Q3": {
+      "source_rows": 69021,
+      "blank_rows": 1,
+      "non_blank": 69020,
+      "training_eligible": 58392,
+      "primary_eval": 60993,
+      "filtered_eval": 58392,
+      "date_min": "2024-07-01",
+      "date_max": "2024-09-30"
+    },
+    "2024-Q4": {
+      "source_rows": 72939,
+      "blank_rows": 1,
+      "non_blank": 72938,
+      "training_eligible": 63053,
+      "primary_eval": 65442,
+      "filtered_eval": 63053,
+      "date_min": "2024-10-01",
+      "date_max": "2024-12-31"
+    },
+    "2025-Q1": {
+      "source_rows": 65729,
+      "blank_rows": 1,
+      "non_blank": 65728,
+      "training_eligible": 55795,
+      "primary_eval": 58973,
+      "filtered_eval": 55795,
+      "date_min": "2025-01-01",
+      "date_max": "2025-03-31"
+    },
+    "2025-Q2": {
+      "source_rows": 42518,
+      "blank_rows": 0,
+      "non_blank": 42518,
+      "training_eligible": 37130,
+      "primary_eval": 38282,
+      "filtered_eval": 37130,
+      "date_min": "2025-04-01",
+      "date_max": "2025-06-30"
+    },
+    "2025-Q3": {
+      "source_rows": 48820,
+      "blank_rows": 0,
+      "non_blank": 48820,
+      "training_eligible": 41587,
+      "primary_eval": 44016,
+      "filtered_eval": 41587,
+      "date_min": "2025-07-01",
+      "date_max": "2025-09-30"
+    },
+    "2025-Q4": {
+      "source_rows": 44490,
+      "blank_rows": 0,
+      "non_blank": 44490,
+      "training_eligible": 38973,
+      "primary_eval": 40232,
+      "filtered_eval": 38973,
+      "date_min": "2025-10-01",
+      "date_max": "2025-12-31"
+    },
+    "2026-Q1": {
+      "source_rows": 32587,
+      "blank_rows": 1,
+      "non_blank": 32586,
+      "training_eligible": 28492,
+      "primary_eval": 29386,
+      "filtered_eval": 28492,
+      "date_min": "2026-01-01",
+      "date_max": "2026-03-31"
+    },
+    "2026-Q2": {
+      "source_rows": 34664,
+      "blank_rows": 0,
+      "non_blank": 34664,
+      "training_eligible": 30509,
+      "primary_eval": 31416,
+      "filtered_eval": 30509,
+      "date_min": "2026-04-01",
+      "date_max": "2026-06-30"
+    }
+  },
+  "training_exclusions": {
+    "2024-Q3": {
+      "out_of_scope_class": 7736,
+      "bulk_cluster": 2419,
+      "ppm_low": 949,
+      "price_at_floor": 575,
+      "multi_property": 556,
+      "area_tiny": 261,
+      "area_huge": 81,
+      "price_extreme": 40,
+      "ppm_high": 10,
+      "blank_row": 1
+    },
+    "2024-Q4": {
+      "out_of_scope_class": 7166,
+      "bulk_cluster": 1277,
+      "ppm_low": 1094,
+      "price_at_floor": 689,
+      "multi_property": 612,
+      "area_tiny": 354,
+      "area_huge": 75,
+      "price_extreme": 37,
+      "ppm_high": 19,
+      "blank_row": 1
+    },
+    "2025-Q1": {
+      "out_of_scope_class": 6441,
+      "bulk_cluster": 2257,
+      "ppm_low": 952,
+      "price_at_floor": 618,
+      "multi_property": 549,
+      "area_tiny": 289,
+      "area_huge": 76,
+      "price_extreme": 56,
+      "ppm_high": 12,
+      "blank_row": 1
+    },
+    "2025-Q2": {
+      "out_of_scope_class": 4048,
+      "ppm_low": 811,
+      "price_at_floor": 507,
+      "area_tiny": 376,
+      "multi_property": 367,
+      "bulk_cluster": 310,
+      "area_huge": 59,
+      "price_extreme": 32,
+      "ppm_high": 13
+    },
+    "2025-Q3": {
+      "out_of_scope_class": 4588,
+      "bulk_cluster": 1526,
+      "ppm_low": 1031,
+      "price_at_floor": 617,
+      "multi_property": 391,
+      "area_tiny": 254,
+      "area_huge": 79,
+      "price_extreme": 29,
+      "ppm_high": 4
+    },
+    "2025-Q4": {
+      "out_of_scope_class": 4103,
+      "ppm_low": 910,
+      "price_at_floor": 534,
+      "bulk_cluster": 437,
+      "multi_property": 310,
+      "area_tiny": 257,
+      "area_huge": 67,
+      "price_extreme": 34,
+      "ppm_high": 16,
+      "unknown_class": 1
+    },
+    "2026-Q1": {
+      "out_of_scope_class": 3086,
+      "ppm_low": 830,
+      "price_at_floor": 536,
+      "multi_property": 206,
+      "area_tiny": 198,
+      "bulk_cluster": 187,
+      "area_huge": 70,
+      "price_extreme": 15,
+      "ppm_high": 2,
+      "blank_row": 1
+    },
+    "2026-Q2": {
+      "out_of_scope_class": 3131,
+      "ppm_low": 934,
+      "price_at_floor": 583,
+      "area_tiny": 225,
+      "multi_property": 217,
+      "area_huge": 81,
+      "bulk_cluster": 44,
+      "price_extreme": 22,
+      "ppm_high": 17
+    }
+  },
+  "evaluation_exclusions": {
+    "2024-Q3": {
+      "out_of_scope_class": 7736,
+      "multi_property": 556,
+      "blank_row": 1
+    },
+    "2024-Q4": {
+      "out_of_scope_class": 7166,
+      "multi_property": 612,
+      "blank_row": 1
+    },
+    "2025-Q1": {
+      "out_of_scope_class": 6441,
+      "multi_property": 549,
+      "blank_row": 1
+    },
+    "2025-Q2": {
+      "out_of_scope_class": 4048,
+      "multi_property": 367
+    },
+    "2025-Q3": {
+      "out_of_scope_class": 4588,
+      "multi_property": 391
+    },
+    "2025-Q4": {
+      "out_of_scope_class": 4103,
+      "multi_property": 310,
+      "unknown_class": 1
+    },
+    "2026-Q1": {
+      "out_of_scope_class": 3086,
+      "multi_property": 206,
+      "blank_row": 1
+    },
+    "2026-Q2": {
+      "out_of_scope_class": 3131,
+      "multi_property": 217
+    }
+  },
+  "dev_twins": {
+    "2024-Q4": {
+      "primary_rows": 65442,
+      "twin_prev": 9473,
+      "twin_any": 9473
+    },
+    "2025-Q1": {
+      "primary_rows": 58973,
+      "twin_prev": 8370,
+      "twin_any": 9965
+    },
+    "2025-Q2": {
+      "primary_rows": 38282,
+      "twin_prev": 5005,
+      "twin_any": 7334
+    },
+    "2025-Q3": {
+      "primary_rows": 44016,
+      "twin_prev": 4702,
+      "twin_any": 8174
+    },
+    "2025-Q4": {
+      "primary_rows": 40232,
+      "twin_prev": 3835,
+      "twin_any": 6754
+    },
+    "2026-Q1": {
+      "primary_rows": 29386,
+      "twin_prev": 2880,
+      "twin_any": 5361
+    }
+  },
+  "development": {
+    "folds": [
+      {
+        "target": "2024-Q4",
+        "train": "2024-Q3",
+        "train_rows": 58392,
+        "model": "national",
+        "cohort": "primary",
+        "n": 65442,
+        "n_predicted": 65442,
+        "coverage": 1.0,
+        "mdape": 0.7072705390311592,
+        "within_20pct": 0.11188533357782464,
+        "median_pct_error": -0.06520103203612126,
+        "within_10pct": 0.052382262155802085
+      },
+      {
+        "target": "2024-Q4",
+        "train": "2024-Q3",
+        "train_rows": 58392,
+        "model": "national",
+        "cohort": "filtered",
+        "n": 63053,
+        "n_predicted": 63053,
+        "coverage": 1.0,
+        "mdape": 0.7040536443775532,
+        "within_20pct": 0.11314291151888094,
+        "median_pct_error": -0.04768070254169421,
+        "within_10pct": 0.05203558910757616
+      },
+      {
+        "target": "2024-Q4",
+        "train": "2024-Q3",
+        "train_rows": 58392,
+        "model": "hierarchical",
+        "cohort": "primary",
+        "n": 65442,
+        "n_predicted": 65442,
+        "coverage": 1.0,
+        "mdape": 0.2643299727019477,
+        "within_20pct": 0.41797316707924576,
+        "median_pct_error": -0.038461538461538436,
+        "within_10pct": 0.24300907673970845
+      },
+      {
+        "target": "2024-Q4",
+        "train": "2024-Q3",
+        "train_rows": 58392,
+        "model": "hierarchical",
+        "cohort": "filtered",
+        "n": 63053,
+        "n_predicted": 63053,
+        "coverage": 1.0,
+        "mdape": 0.26302095238095236,
+        "within_20pct": 0.41974212170713526,
+        "median_pct_error": -0.04419462018114795,
+        "within_10pct": 0.24222479501371863
+      },
+      {
+        "target": "2024-Q4",
+        "train": "2024-Q3",
+        "train_rows": 58392,
+        "model": "area_hierarchical",
+        "cohort": "primary",
+        "n": 65442,
+        "n_predicted": 65442,
+        "coverage": 1.0,
+        "mdape": 0.25,
+        "within_20pct": 0.4315577152287522,
+        "median_pct_error": -0.042293233082706716,
+        "within_10pct": 0.259924818923627
+      },
+      {
+        "target": "2024-Q4",
+        "train": "2024-Q3",
+        "train_rows": 58392,
+        "model": "area_hierarchical",
+        "cohort": "filtered",
+        "n": 63053,
+        "n_predicted": 63053,
+        "coverage": 1.0,
+        "mdape": 0.25,
+        "within_20pct": 0.4333180023155124,
+        "median_pct_error": -0.04347826086956519,
+        "within_10pct": 0.2577355558022616
+      },
+      {
+        "target": "2025-Q1",
+        "train": "2024-Q3+2024-Q4",
+        "train_rows": 121445,
+        "model": "national",
+        "cohort": "primary",
+        "n": 58973,
+        "n_predicted": 58973,
+        "coverage": 1.0,
+        "mdape": 0.7022588999309016,
+        "within_20pct": 0.11057602631712818,
+        "median_pct_error": -0.008522136769902322,
+        "within_10pct": 0.04732674274668069
+      },
+      {
+        "target": "2025-Q1",
+        "train": "2024-Q3+2024-Q4",
+        "train_rows": 121445,
+        "model": "national",
+        "cohort": "filtered",
+        "n": 55795,
+        "n_predicted": 55795,
+        "coverage": 1.0,
+        "mdape": 0.6948339542394832,
+        "within_20pct": 0.11574513845326642,
+        "median_pct_error": -0.02796287918617868,
+        "within_10pct": 0.04907249753562147
+      },
+      {
+        "target": "2025-Q1",
+        "train": "2024-Q3+2024-Q4",
+        "train_rows": 121445,
+        "model": "hierarchical",
+        "cohort": "primary",
+        "n": 58973,
+        "n_predicted": 58973,
+        "coverage": 1.0,
+        "mdape": 0.2622867256637169,
+        "within_20pct": 0.41183253353229443,
+        "median_pct_error": -0.07343035227368966,
+        "within_10pct": 0.2344462720227901
+      },
+      {
+        "target": "2025-Q1",
+        "train": "2024-Q3+2024-Q4",
+        "train_rows": 121445,
+        "model": "hierarchical",
+        "cohort": "filtered",
+        "n": 55795,
+        "n_predicted": 55795,
+        "coverage": 1.0,
+        "mdape": 0.25,
+        "within_20pct": 0.42432117573259254,
+        "median_pct_error": -0.08301441611521831,
+        "within_10pct": 0.23851599605699436
+      },
+      {
+        "target": "2025-Q1",
+        "train": "2024-Q3+2024-Q4",
+        "train_rows": 121445,
+        "model": "area_hierarchical",
+        "cohort": "primary",
+        "n": 58973,
+        "n_predicted": 58973,
+        "coverage": 1.0,
+        "mdape": 0.24602248295349838,
+        "within_20pct": 0.43979448222067724,
+        "median_pct_error": -0.068113644898108,
+        "within_10pct": 0.25972902853848373
+      },
+      {
+        "target": "2025-Q1",
+        "train": "2024-Q3+2024-Q4",
+        "train_rows": 121445,
+        "model": "area_hierarchical",
+        "cohort": "filtered",
+        "n": 55795,
+        "n_predicted": 55795,
+        "coverage": 1.0,
+        "mdape": 0.23437905107596602,
+        "within_20pct": 0.45337395823998566,
+        "median_pct_error": -0.07600000000000007,
+        "within_10pct": 0.26387669145980824
+      },
+      {
+        "target": "2025-Q2",
+        "train": "2024-Q3+2024-Q4+2025-Q1",
+        "train_rows": 177240,
+        "model": "national",
+        "cohort": "primary",
+        "n": 38282,
+        "n_predicted": 38282,
+        "coverage": 1.0,
+        "mdape": 0.7362176583106816,
+        "within_20pct": 0.10224126221200565,
+        "median_pct_error": 0.058201398765250434,
+        "within_10pct": 0.04150775821534925
+      },
+      {
+        "target": "2025-Q2",
+        "train": "2024-Q3+2024-Q4+2025-Q1",
+        "train_rows": 177240,
+        "model": "national",
+        "cohort": "filtered",
+        "n": 37130,
+        "n_predicted": 37130,
+        "coverage": 1.0,
+        "mdape": 0.731195564516129,
+        "within_20pct": 0.10463237274441153,
+        "median_pct_error": 0.0588828247779839,
+        "within_10pct": 0.04252625908968489
+      },
+      {
+        "target": "2025-Q2",
+        "train": "2024-Q3+2024-Q4+2025-Q1",
+        "train_rows": 177240,
+        "model": "hierarchical",
+        "cohort": "primary",
+        "n": 38282,
+        "n_predicted": 38282,
+        "coverage": 1.0,
+        "mdape": 0.27760665161252757,
+        "within_20pct": 0.39898646883652894,
+        "median_pct_error": -0.03935573438906348,
+        "within_10pct": 0.2440311373491458
+      },
+      {
+        "target": "2025-Q2",
+        "train": "2024-Q3+2024-Q4+2025-Q1",
+        "train_rows": 177240,
+        "model": "hierarchical",
+        "cohort": "filtered",
+        "n": 37130,
+        "n_predicted": 37130,
+        "coverage": 1.0,
+        "mdape": 0.2712662510656437,
+        "within_20pct": 0.4072178831133854,
+        "median_pct_error": -0.042109245798037265,
+        "within_10pct": 0.24804740102343117
+      },
+      {
+        "target": "2025-Q2",
+        "train": "2024-Q3+2024-Q4+2025-Q1",
+        "train_rows": 177240,
+        "model": "area_hierarchical",
+        "cohort": "primary",
+        "n": 38282,
+        "n_predicted": 38282,
+        "coverage": 1.0,
+        "mdape": 0.2566690481145336,
+        "within_20pct": 0.4260487957786949,
+        "median_pct_error": -0.03678595759332537,
+        "within_10pct": 0.2682461731361998
+      },
+      {
+        "target": "2025-Q2",
+        "train": "2024-Q3+2024-Q4+2025-Q1",
+        "train_rows": 177240,
+        "model": "area_hierarchical",
+        "cohort": "filtered",
+        "n": 37130,
+        "n_predicted": 37130,
+        "coverage": 1.0,
+        "mdape": 0.2500000000000002,
+        "within_20pct": 0.43406948559116615,
+        "median_pct_error": -0.036932054350486576,
+        "within_10pct": 0.2728252087260975
+      },
+      {
+        "target": "2025-Q3",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2",
+        "train_rows": 214370,
+        "model": "national",
+        "cohort": "primary",
+        "n": 44016,
+        "n_predicted": 44016,
+        "coverage": 1.0,
+        "mdape": 0.7105263157894737,
+        "within_20pct": 0.11011904761904762,
+        "median_pct_error": 0.11206237083478465,
+        "within_10pct": 0.059955470737913484
+      },
+      {
+        "target": "2025-Q3",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2",
+        "train_rows": 214370,
+        "model": "national",
+        "cohort": "filtered",
+        "n": 41587,
+        "n_predicted": 41587,
+        "coverage": 1.0,
+        "mdape": 0.7179437037037038,
+        "within_20pct": 0.1149157188544497,
+        "median_pct_error": 0.05808813559322035,
+        "within_10pct": 0.0618702960059634
+      },
+      {
+        "target": "2025-Q3",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2",
+        "train_rows": 214370,
+        "model": "hierarchical",
+        "cohort": "primary",
+        "n": 44016,
+        "n_predicted": 44016,
+        "coverage": 1.0,
+        "mdape": 0.2969127557327831,
+        "within_20pct": 0.3899945474372955,
+        "median_pct_error": 0.0,
+        "within_10pct": 0.23657306434023992
+      },
+      {
+        "target": "2025-Q3",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2",
+        "train_rows": 214370,
+        "model": "hierarchical",
+        "cohort": "filtered",
+        "n": 41587,
+        "n_predicted": 41587,
+        "coverage": 1.0,
+        "mdape": 0.27915568082932096,
+        "within_20pct": 0.405751797436699,
+        "median_pct_error": -0.011249999999999982,
+        "within_10pct": 0.24356168995118666
+      },
+      {
+        "target": "2025-Q3",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2",
+        "train_rows": 214370,
+        "model": "area_hierarchical",
+        "cohort": "primary",
+        "n": 44016,
+        "n_predicted": 44016,
+        "coverage": 1.0,
+        "mdape": 0.2711623542761216,
+        "within_20pct": 0.4137586332242821,
+        "median_pct_error": 0.0,
+        "within_10pct": 0.2524763722282806
+      },
+      {
+        "target": "2025-Q3",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2",
+        "train_rows": 214370,
+        "model": "area_hierarchical",
+        "cohort": "filtered",
+        "n": 41587,
+        "n_predicted": 41587,
+        "coverage": 1.0,
+        "mdape": 0.2558111245790746,
+        "within_20pct": 0.43037487676437347,
+        "median_pct_error": -0.004645297416630112,
+        "within_10pct": 0.26027364320580954
+      },
+      {
+        "target": "2025-Q4",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2+2025-Q3",
+        "train_rows": 255957,
+        "model": "national",
+        "cohort": "primary",
+        "n": 40232,
+        "n_predicted": 40232,
+        "coverage": 1.0,
+        "mdape": 0.7025216925824994,
+        "within_20pct": 0.09472559156890038,
+        "median_pct_error": -0.07312024907398973,
+        "within_10pct": 0.05160071584808113
+      },
+      {
+        "target": "2025-Q4",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2+2025-Q3",
+        "train_rows": 255957,
+        "model": "national",
+        "cohort": "filtered",
+        "n": 38973,
+        "n_predicted": 38973,
+        "coverage": 1.0,
+        "mdape": 0.6992694855382784,
+        "within_20pct": 0.09737510584250635,
+        "median_pct_error": -0.06986042029749695,
+        "within_10pct": 0.05308803530649424
+      },
+      {
+        "target": "2025-Q4",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2+2025-Q3",
+        "train_rows": 255957,
+        "model": "hierarchical",
+        "cohort": "primary",
+        "n": 40232,
+        "n_predicted": 40232,
+        "coverage": 1.0,
+        "mdape": 0.2897443925946193,
+        "within_20pct": 0.4009992046132432,
+        "median_pct_error": -0.019957315786062912,
+        "within_10pct": 0.24960230662159474
+      },
+      {
+        "target": "2025-Q4",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2+2025-Q3",
+        "train_rows": 255957,
+        "model": "hierarchical",
+        "cohort": "filtered",
+        "n": 38973,
+        "n_predicted": 38973,
+        "coverage": 1.0,
+        "mdape": 0.28421052631578947,
+        "within_20pct": 0.40394632181253687,
+        "median_pct_error": -0.020798245270455484,
+        "within_10pct": 0.24786390578092526
+      },
+      {
+        "target": "2025-Q4",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2+2025-Q3",
+        "train_rows": 255957,
+        "model": "area_hierarchical",
+        "cohort": "primary",
+        "n": 40232,
+        "n_predicted": 40232,
+        "coverage": 1.0,
+        "mdape": 0.2554263913631127,
+        "within_20pct": 0.4289620202823623,
+        "median_pct_error": -0.007472084367245613,
+        "within_10pct": 0.27498011533107974
+      },
+      {
+        "target": "2025-Q4",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2+2025-Q3",
+        "train_rows": 255957,
+        "model": "area_hierarchical",
+        "cohort": "filtered",
+        "n": 38973,
+        "n_predicted": 38973,
+        "coverage": 1.0,
+        "mdape": 0.2500000000000001,
+        "within_20pct": 0.43222230775152026,
+        "median_pct_error": -0.00807645803396062,
+        "within_10pct": 0.27375362430400535
+      },
+      {
+        "target": "2026-Q1",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2+2025-Q3+2025-Q4",
+        "train_rows": 294930,
+        "model": "national",
+        "cohort": "primary",
+        "n": 29386,
+        "n_predicted": 29386,
+        "coverage": 1.0,
+        "mdape": 0.752445,
+        "within_20pct": 0.09160824882597154,
+        "median_pct_error": 0.12630484976629175,
+        "within_10pct": 0.04566800517253114
+      },
+      {
+        "target": "2026-Q1",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2+2025-Q3+2025-Q4",
+        "train_rows": 294930,
+        "model": "national",
+        "cohort": "filtered",
+        "n": 28492,
+        "n_predicted": 28492,
+        "coverage": 1.0,
+        "mdape": 0.7432735142857143,
+        "within_20pct": 0.09409658851607469,
+        "median_pct_error": 0.10000000000000009,
+        "within_10pct": 0.04696055032991717
+      },
+      {
+        "target": "2026-Q1",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2+2025-Q3+2025-Q4",
+        "train_rows": 294930,
+        "model": "hierarchical",
+        "cohort": "primary",
+        "n": 29386,
+        "n_predicted": 29386,
+        "coverage": 1.0,
+        "mdape": 0.32087096783686964,
+        "within_20pct": 0.36663717416456815,
+        "median_pct_error": 0.0035064004096261314,
+        "within_10pct": 0.21380929694412304
+      },
+      {
+        "target": "2026-Q1",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2+2025-Q3+2025-Q4",
+        "train_rows": 294930,
+        "model": "hierarchical",
+        "cohort": "filtered",
+        "n": 28492,
+        "n_predicted": 28492,
+        "coverage": 1.0,
+        "mdape": 0.3097575893315287,
+        "within_20pct": 0.3767022322055314,
+        "median_pct_error": 0.0,
+        "within_10pct": 0.21928962515793907
+      },
+      {
+        "target": "2026-Q1",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2+2025-Q3+2025-Q4",
+        "train_rows": 294930,
+        "model": "area_hierarchical",
+        "cohort": "primary",
+        "n": 29386,
+        "n_predicted": 29386,
+        "coverage": 1.0,
+        "mdape": 0.29032258064516125,
+        "within_20pct": 0.4005989246580004,
+        "median_pct_error": 4.210372259727535e-07,
+        "within_10pct": 0.24219015857891513
+      },
+      {
+        "target": "2026-Q1",
+        "train": "2024-Q3+2024-Q4+2025-Q1+2025-Q2+2025-Q3+2025-Q4",
+        "train_rows": 294930,
+        "model": "area_hierarchical",
+        "cohort": "filtered",
+        "n": 28492,
+        "n_predicted": 28492,
+        "coverage": 1.0,
+        "mdape": 0.2757408181432319,
+        "within_20pct": 0.41106275445739154,
+        "median_pct_error": 0.0,
+        "within_10pct": 0.248490804436333
+      }
+    ],
+    "mean_primary_mdape": {
+      "national": 0.7185400176074527,
+      "hierarchical": 0.285291911023744,
+      "area_hierarchical": 0.2616004762254046
+    },
+    "trailing4_diagnostic": [
+      {
+        "target": "2025-Q4",
+        "train": "2024-Q4+2025-Q1+2025-Q2+2025-Q3",
+        "model": "national",
+        "expanding_mdape": 0.7025216925824994,
+        "trailing4_mdape": 0.7023078806907379,
+        "expanding_signed": -0.07312024907398973,
+        "trailing4_signed": -0.0723607945294692
+      },
+      {
+        "target": "2025-Q4",
+        "train": "2024-Q4+2025-Q1+2025-Q2+2025-Q3",
+        "model": "hierarchical",
+        "expanding_mdape": 0.2897443925946193,
+        "trailing4_mdape": 0.2941156200701629,
+        "expanding_signed": -0.019957315786062912,
+        "trailing4_signed": -0.006846966931391141
+      },
+      {
+        "target": "2025-Q4",
+        "train": "2024-Q4+2025-Q1+2025-Q2+2025-Q3",
+        "model": "area_hierarchical",
+        "expanding_mdape": 0.2554263913631127,
+        "trailing4_mdape": 0.25925107201702946,
+        "expanding_signed": -0.007472084367245613,
+        "trailing4_signed": 0.0
+      },
+      {
+        "target": "2026-Q1",
+        "train": "2025-Q1+2025-Q2+2025-Q3+2025-Q4",
+        "model": "national",
+        "expanding_mdape": 0.752445,
+        "trailing4_mdape": 0.752445,
+        "expanding_signed": 0.12630484976629175,
+        "trailing4_signed": 0.12630484976629175
+      },
+      {
+        "target": "2026-Q1",
+        "train": "2025-Q1+2025-Q2+2025-Q3+2025-Q4",
+        "model": "hierarchical",
+        "expanding_mdape": 0.32087096783686964,
+        "trailing4_mdape": 0.3241545763760048,
+        "expanding_signed": 0.0035064004096261314,
+        "trailing4_signed": 0.02341419332879513
+      },
+      {
+        "target": "2026-Q1",
+        "train": "2025-Q1+2025-Q2+2025-Q3+2025-Q4",
+        "model": "area_hierarchical",
+        "expanding_mdape": 0.29032258064516125,
+        "trailing4_mdape": 0.2914261890997829,
+        "expanding_signed": 4.210372259727535e-07,
+        "trailing4_signed": 0.019078306458565675
+      }
+    ]
+  },
+  "selection": {
+    "rule": "lowest mean development primary MdAPE; ties within 0.1 pp go to the simpler model",
+    "selected": "area_hierarchical",
+    "decided_before_validation": true
+  },
+  "validation": {
+    "train_periods": [
+      "2024-Q3",
+      "2024-Q4",
+      "2025-Q1",
+      "2025-Q2",
+      "2025-Q3",
+      "2025-Q4",
+      "2026-Q1"
+    ],
+    "train_rows": 323422,
+    "metrics": {
+      "national": {
+        "primary": {
+          "n": 31416,
+          "n_predicted": 31416,
+          "coverage": 1.0,
+          "mdape": 0.7584881574093052,
+          "within_20pct": 0.08673924115100586,
+          "median_pct_error": 0.20999999999999996,
+          "within_10pct": 0.045613700025464735
+        },
+        "filtered": {
+          "n": 30509,
+          "n_predicted": 30509,
+          "coverage": 1.0,
+          "mdape": 0.7482466666666667,
+          "within_20pct": 0.08889180241895835,
+          "median_pct_error": 0.1592,
+          "within_10pct": 0.04670752892589072
+        }
+      },
+      "hierarchical": {
+        "primary": {
+          "n": 31416,
+          "n_predicted": 31416,
+          "coverage": 1.0,
+          "mdape": 0.3441104820792848,
+          "within_20pct": 0.35106315253374076,
+          "median_pct_error": -0.006287585744504054,
+          "within_10pct": 0.20562770562770563
+        },
+        "filtered": {
+          "n": 30509,
+          "n_predicted": 30509,
+          "coverage": 1.0,
+          "mdape": 0.33314188427883384,
+          "within_20pct": 0.3608771182274083,
+          "median_pct_error": -0.015776535972759187,
+          "within_10pct": 0.21144580287783932
+        }
+      },
+      "area_hierarchical": {
+        "primary": {
+          "n": 31416,
+          "n_predicted": 31416,
+          "coverage": 1.0,
+          "mdape": 0.3126364547985421,
+          "within_20pct": 0.3826712503183091,
+          "median_pct_error": 0.0,
+          "within_10pct": 0.22717723453017571
+        },
+        "filtered": {
+          "n": 30509,
+          "n_predicted": 30509,
+          "coverage": 1.0,
+          "mdape": 0.2987012987012987,
+          "within_20pct": 0.39286767838998327,
+          "median_pct_error": -0.005878096977427472,
+          "within_10pct": 0.23353764462945362
+        }
+      }
+    },
+    "twins": {
+      "reference_id_overlap_with_training": 0,
+      "primary_rows": 31416,
+      "twin_prev": 2653,
+      "twin_prev_metrics": {
+        "twin": {
+          "n": 2653,
+          "n_predicted": 2653,
+          "coverage": 1.0,
+          "mdape": 0.15625,
+          "within_20pct": 0.5631360723709009,
+          "median_pct_error": 0.0640354533560572,
+          "within_10pct": 0.39313984168865435
+        },
+        "not_twin": {
+          "n": 28763,
+          "n_predicted": 28763,
+          "coverage": 1.0,
+          "mdape": 0.32937061560017555,
+          "within_20pct": 0.36602579703090776,
+          "median_pct_error": -0.01516666666666655,
+          "within_10pct": 0.21186941556861244
+        }
+      },
+      "twin_any": 5825,
+      "twin_any_metrics": {
+        "twin": {
+          "n": 5825,
+          "n_predicted": 5825,
+          "coverage": 1.0,
+          "mdape": 0.19047619047619047,
+          "within_20pct": 0.5194849785407726,
+          "median_pct_error": 0.05798319327731072,
+          "within_10pct": 0.34969957081545067
+        },
+        "not_twin": {
+          "n": 25591,
+          "n_predicted": 25591,
+          "coverage": 1.0,
+          "mdape": 0.3421393688955674,
+          "within_20pct": 0.35152983470751437,
+          "median_pct_error": -0.027724632135527116,
+          "within_10pct": 0.1992888124731351
+        }
+      },
+      "within_quarter_repeated_rows": 3708,
+      "twins_also_bulk_in_target": 24
+    },
+    "bootstrap": {
+      "reps": 1000,
+      "seed": 20261120,
+      "groups": 3676,
+      "mdape_ci": {
+        "national": [
+          0.7276604657336226,
+          0.8004589636194029
+        ],
+        "hierarchical": [
+          0.3220527832388358,
+          0.3687422334974333
+        ],
+        "area_hierarchical": [
+          0.28512656310722595,
+          0.33504035362881346
+        ]
+      },
+      "diff_ci": {
+        "area_hierarchical - national": [
+          -0.48851993280030254,
+          -0.4128082461525197
+        ],
+        "area_hierarchical - hierarchical": [
+          -0.044074247470493016,
+          -0.020201118514100162
+        ]
+      }
+    }
+  }
+}

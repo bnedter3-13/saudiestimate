@@ -16,8 +16,23 @@ REGION_MAP = {
     "منطقة المدينة المنورة": "منطقة المدينة المنوره",
 }
 
-# Property classes kept in the pipeline: residential, commercial, agricultural
+# Recognised property classes: residential, commercial, agricultural.
+# Rows with any other class are kept but flagged (see ingest.py).
 KEPT_CLASSES = ["سكني", "تجاري", "زراعي"]
+
+# Classes in scope for the first baseline model (single-property residential,
+# per reports/data-audit-2025-q1.md). Other rows stay in the processed file.
+TRAINING_CLASSES = ["سكني"]
+
+# SHA-256 of each audited raw file. Ingestion refuses files that do not match.
+RAW_SHA256 = {
+    "MOJ-Sales-2024-Q4.csv": "f7a12d5d4708566af287bde6cb0f9b34076da9b72cfcf7d36ec4286c6638c9bd",
+    "MOJ-Sales-2025-Q1.csv": "1791ffb992ba7790b8ff541c6adc52b70b1fa5e0bdbe95a480e228e25b0b4f79",
+}
+
+# Quarters reserved for the final, frozen evaluation. Baseline code refuses to
+# fit or evaluate on them unless explicitly run as the final holdout.
+HOLDOUT_PERIODS = ["2025-Q2"]
 
 
 class Settings(BaseSettings):

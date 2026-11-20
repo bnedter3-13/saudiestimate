@@ -1,0 +1,266 @@
+{
+  "status": "complete",
+  "reserved_holdout": "2026-Q3",
+  "completed": [
+    {
+      "quarter": "2020-Q1",
+      "source_sha256": "fe863179817ad19d133f1469be19cc3b83becf6a6265e2aef67a87cb54b97eca",
+      "parquet_sha256": "ea755c865632110c194edd1c8a6fd42e4b2be79da62ae691701e500b32cf893a",
+      "source_rows": 80635,
+      "blank_rows": 1,
+      "training_eligible": 70127,
+      "evaluation_eligible": 70606,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/f360086f-8356-4e89-a06d-d0bc7885df72/resources/202a250f-f981-44c5-93cb-5f161a262239/download"
+    },
+    {
+      "quarter": "2020-Q2",
+      "source_sha256": "c97a2792b4e402efb4df8b6dc8e570bee2101e3b1ed2310d60b7e79c6176e06d",
+      "parquet_sha256": "19008d34683db4ae83d15e329b9efb4bce60853fa8e5756f13ef49d174ac56b2",
+      "source_rows": 49618,
+      "blank_rows": 0,
+      "training_eligible": 41732,
+      "evaluation_eligible": 42116,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/76bbe761-fa5f-4a32-b957-d16c3fe937b8/resources/017b1ff7-4d72-48d8-97c9-4381a9d1a804/download"
+    },
+    {
+      "quarter": "2020-Q3",
+      "source_sha256": "fc1603bbed2f5235067bfeddc71a3482ad4c2cb87ddafa0abd252d66f08f0995",
+      "parquet_sha256": "acada73d39811b6be82b68dbe63934d006d17741f73f0d679e3e9a4969e1dd0b",
+      "source_rows": 64317,
+      "blank_rows": 1,
+      "training_eligible": 54048,
+      "evaluation_eligible": 54706,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/ab9f7da6-ed0e-4374-ae88-00212a1e85d4/resources/35647886-ba61-40b2-b2c2-5d0db27712ef/download"
+    },
+    {
+      "quarter": "2020-Q4",
+      "source_sha256": "caef54b6efd853bb8f6fe2bddbc9089c3c578e914900f5f73fd24f64e5f594b6",
+      "parquet_sha256": "17c20ebf3bcde75e74a431fb223d8d67986020749c6b00b2d3ad786c142f9291",
+      "source_rows": 82244,
+      "blank_rows": 1,
+      "training_eligible": 67086,
+      "evaluation_eligible": 68579,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/ea0d756b-6340-4f8f-b6be-77b90136a459/resources/d1ce2be3-b2c4-4a99-82d9-6528688b0b6f/download"
+    },
+    {
+      "quarter": "2021-Q1",
+      "source_sha256": "84443bb55de3359f31f91ebeae9adc17da084028a8f6ae35c9e83d4af4aea7c3",
+      "parquet_sha256": "fbb8ccb5a03781cb5b04feb12d58a6e6e1d733dfcec32f249956578e0513c089",
+      "source_rows": 92963,
+      "blank_rows": 0,
+      "training_eligible": 75450,
+      "evaluation_eligible": 77108,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/ffc8e463-77c4-478a-b6e0-d7776c807fb1/resources/8471a739-9571-470c-a6ae-97f57797ca25/download"
+    },
+    {
+      "quarter": "2021-Q2",
+      "source_sha256": "3529e082359b56c13acb49bf653ea025b3e1eca25cf00e6c01ba3d45991017c4",
+      "parquet_sha256": "680782c692d3eb27b7f3ff0e08a276e17f127c90cf16b1c4fa4fe65ccb0bc356",
+      "source_rows": 66672,
+      "blank_rows": 1,
+      "training_eligible": 51799,
+      "evaluation_eligible": 54603,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/a16043a1-0a6e-430c-84d9-9570d0150991/resources/53904dcd-9abd-4328-87e0-f02a032fed6c/download"
+    },
+    {
+      "quarter": "2021-Q3",
+      "source_sha256": "59dcf22fa157f46ef8045293bb2ffd2a878d3805bca0a2d2c57785f74b88fde4",
+      "parquet_sha256": "58cd376584ffc1a0e7aea91dbe4bc09180655c5b79d15d97c81a40b8b93c3f38",
+      "source_rows": 55911,
+      "blank_rows": 0,
+      "training_eligible": 43273,
+      "evaluation_eligible": 45648,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/ff1354eb-a252-4af6-aa6a-48465f23cfae/resources/e01cbb36-618a-4a0c-8205-fce89e06149c/download"
+    },
+    {
+      "quarter": "2021-Q4",
+      "source_sha256": "18da5b247e22eb08f88f55efdc0272d8bcf562957b8a5f2905cb7be64912d018",
+      "parquet_sha256": "9331fe5f4fa81a73cdef184bc8b7dbd222b48934a0e65647bffca025742aa9a9",
+      "source_rows": 66339,
+      "blank_rows": 1,
+      "training_eligible": 52833,
+      "evaluation_eligible": 54028,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/ed3fcb12-0c4d-4726-a162-ccca0b458862/resources/cfdd5fb4-ac24-443a-831a-07aa4022472c/download"
+    },
+    {
+      "quarter": "2022-Q1",
+      "source_sha256": "3e264c2bc422751cc97397a4cbd5db629a69d03333145c9ed8972f4179aba107",
+      "parquet_sha256": "651317a13c8a8511005ed5260177af6c2c7d41c54a115b0f50e0a1dbeeb9cd96",
+      "source_rows": 71252,
+      "blank_rows": 1,
+      "training_eligible": 58364,
+      "evaluation_eligible": 59237,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/5cd85ee3-eebb-4c3c-903d-c8fdcf66dfaf/resources/83e5b213-74f6-4ebb-9cb3-c5e37ade1f6e/download"
+    },
+    {
+      "quarter": "2022-Q2",
+      "source_sha256": "d1b0c12db44ccced1fd0046914c8553601721731aed9a36bd562d4394a184a51",
+      "parquet_sha256": "7f67e161dc9df30374c9ebebf5988173b6b5884cd705da1f0ee4cf657aa0c650",
+      "source_rows": 53016,
+      "blank_rows": 0,
+      "training_eligible": 42818,
+      "evaluation_eligible": 43622,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/bb7db946-705b-46ee-82d0-d4f010c45c5d/resources/76094f9a-b0d8-4d00-9db9-c551d48e5bd0/download"
+    },
+    {
+      "quarter": "2022-Q3",
+      "source_sha256": "51ca2842247d5dbab19dccf1ab11bf5f52bb2d6730ac3663586c98e2104dd388",
+      "parquet_sha256": "44f50622bbf6d599a7445a6c3da6cab10ffe1425ef3e089ba9a388a84c0eeb3f",
+      "source_rows": 45976,
+      "blank_rows": 0,
+      "training_eligible": 36449,
+      "evaluation_eligible": 38299,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/79ae5941-a23e-424a-8af1-0c0501691dba/resources/b7b37008-97c0-4d48-9a9f-9014c9942dc7/download"
+    },
+    {
+      "quarter": "2022-Q4",
+      "source_sha256": "7903616209a25439306b7d268f1e843be1e58ce67dce6cc9196fa257c27ebece",
+      "parquet_sha256": "af79fa85dd02a12111fd789bd055ae51979d6b050302f8f239a18c5ca3e9124b",
+      "source_rows": 43512,
+      "blank_rows": 1,
+      "training_eligible": 35045,
+      "evaluation_eligible": 35887,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/3ca33a02-3ba2-497a-a331-a0f7442009f7/resources/34a44a8c-6742-4b43-875f-4bc806e6836f/download"
+    },
+    {
+      "quarter": "2023-Q1",
+      "source_sha256": "9202daf6c951252a88c0702e152e23cc1d11dab14eaeba067a41695f97d5cd6c",
+      "parquet_sha256": "00cb2b35499c72eb6bfad8c39f55d578b4bcbfc6876ecf3f431c1b2d9f70c399",
+      "source_rows": 44091,
+      "blank_rows": 0,
+      "training_eligible": 30714,
+      "evaluation_eligible": 30962,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/ed818df9-71ec-4cd7-99ea-8613405e9684/resources/c1c42fc6-74ae-468f-bee4-142b587a30b6/download"
+    },
+    {
+      "quarter": "2023-Q2",
+      "source_sha256": "bb79c8500b0d9f9d165c8be8bded851d37063384b6bda197faeff63f65b48822",
+      "parquet_sha256": "fd574a8274510fbceaea6db4e0c742634d8a26b2b901276563a125e2234cb25d",
+      "source_rows": 38811,
+      "blank_rows": 0,
+      "training_eligible": 31635,
+      "evaluation_eligible": 32510,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/35840b98-250d-4e50-bc8a-b561aa3de026/resources/1f79755e-ba64-4d43-a015-f7030fb634bf/download"
+    },
+    {
+      "quarter": "2023-Q3",
+      "source_sha256": "614953b99e92ac70e2089519a34c5132d78b75df077c57f760a1cf2334553fc7",
+      "parquet_sha256": "4535371c43c529fe8f7f192ab3dd5e0bbacc9776b82944b7dc0d6e8646ba82fd",
+      "source_rows": 48545,
+      "blank_rows": 0,
+      "training_eligible": 38039,
+      "evaluation_eligible": 41206,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/a530f315-f5b7-4693-9d12-e46c7208cb18/resources/445d6982-3b87-4ce3-aaed-0d2687fd262f/download"
+    },
+    {
+      "quarter": "2023-Q4",
+      "source_sha256": "f1472143f5e3fa4aa3d85bf7d7dd06cf21230229fcfb79a45ee6266a955bc1b6",
+      "parquet_sha256": "8e681f6261408369e5269d10095bc10d548787b2540f5f96c19aba9529a088f2",
+      "source_rows": 52342,
+      "blank_rows": 1,
+      "training_eligible": 41878,
+      "evaluation_eligible": 44246,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/e0e477d7-753d-4fee-98de-a474987079e6/resources/b9df9302-e8ad-43e8-9ce1-3fafc6cf20d9/download"
+    },
+    {
+      "quarter": "2024-Q1",
+      "source_sha256": "9a75ed611f68abef249cdab9c48bcb6a8f82e90225385e16976fe6a6854f18e0",
+      "parquet_sha256": "2af78fa4766fe1f7124add584dada833fd9c52fc5538990b743ce2365e28e626",
+      "source_rows": 59099,
+      "blank_rows": 0,
+      "training_eligible": 48303,
+      "evaluation_eligible": 50060,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/bb9624d4-17f1-446e-b14b-44604f9939d0/resources/6d9534ac-7ce6-4ce0-b24d-bfb8b85684d6/download"
+    },
+    {
+      "quarter": "2024-Q2",
+      "source_sha256": "ec63e815af6d02285bd993989996afcc099fb494c8d0051bfc27c842d775c68c",
+      "parquet_sha256": "066867ae9a189553ec131539612baae2fc1c9a26cfde54661adb80177d92e0df",
+      "source_rows": 48272,
+      "blank_rows": 1,
+      "training_eligible": 40541,
+      "evaluation_eligible": 41792,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/ec57c751-35c1-457c-b770-1b912bb0c705/resources/1a59c07f-ecd3-4419-ab5a-4fa5cec3d516/download"
+    },
+    {
+      "quarter": "2024-Q3",
+      "source_sha256": "ebe150d3fca4dd43e69e3e5825182dc0c2378ea0abbdbb540b63985d9f1eac83",
+      "parquet_sha256": "cb0d744763848061b3ebae8d6995fb6c7ef7d18ebb18f8399bc54f21cdf5a284",
+      "source_rows": 69021,
+      "blank_rows": 1,
+      "training_eligible": 58392,
+      "evaluation_eligible": 60993,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/b6ee330e-9bb0-4174-ad94-42dd27faadf0/resources/ae3adc2d-63d8-45f1-bc91-67509b5ce3a3/download"
+    },
+    {
+      "quarter": "2024-Q4",
+      "source_sha256": "f7a12d5d4708566af287bde6cb0f9b34076da9b72cfcf7d36ec4286c6638c9bd",
+      "parquet_sha256": "680064423b49fd5649e34efb8c162197e094376974bc62b41e8b6446bfb7b017",
+      "source_rows": 72939,
+      "blank_rows": 1,
+      "training_eligible": 63053,
+      "evaluation_eligible": 65442,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/65b73189-cd27-4afa-9afd-b3a62ccdafaa/resources/03a04085-293a-4c7a-af05-93cabc3d4e0e/download"
+    },
+    {
+      "quarter": "2025-Q1",
+      "source_sha256": "1791ffb992ba7790b8ff541c6adc52b70b1fa5e0bdbe95a480e228e25b0b4f79",
+      "parquet_sha256": "fe85d4ad02cab129bc2928454312f20704326146bd05f4aeedf9fb6e58ee59ae",
+      "source_rows": 65729,
+      "blank_rows": 1,
+      "training_eligible": 55795,
+      "evaluation_eligible": 58973,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/0fd9a088-8bd9-4d8a-8d69-63eac103238d/resources/5121cedb-4ce3-4628-b09f-d53b1d651471/download"
+    },
+    {
+      "quarter": "2025-Q2",
+      "source_sha256": "de0d53a171a05f4af6a15817df15b3239e1f5d337fedf44c80af76d2ff828b97",
+      "parquet_sha256": "7cf7c8ee451c4b0d6170276db549509eadea05d8935bf9e8b3ee372ae362d18f",
+      "source_rows": 42518,
+      "blank_rows": 0,
+      "training_eligible": 37130,
+      "evaluation_eligible": 38282,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/ad218919-2014-4917-a85d-d4ec1a43c050/resources/99eb8144-610d-4460-9d4d-54372a659c23/download"
+    },
+    {
+      "quarter": "2025-Q3",
+      "source_sha256": "37388aebd1bdb7e31d80c6316867c3ba04121fb70deefd5c310aa6397b2dee5a",
+      "parquet_sha256": "bbbce30fe4acbdcdf863ab72bb4764d6b3d9dd8a281e36efb2dbe78bcd147d85",
+      "source_rows": 48820,
+      "blank_rows": 0,
+      "training_eligible": 41587,
+      "evaluation_eligible": 44016,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/5948497a-d84f-45a4-944c-50c59cff9629/resources/0c60620f-fc62-4994-8bbb-b25bc79ee74a/download"
+    },
+    {
+      "quarter": "2025-Q4",
+      "source_sha256": "0af69b0962325d60fa2990fea45c525a9cc3ef68d4b9c5ef2c19b611d39d49a1",
+      "parquet_sha256": "84cfbe14df3312a3ff3cf30a485785f2ae3683524d3e8283783f40260a21bbba",
+      "source_rows": 44490,
+      "blank_rows": 0,
+      "training_eligible": 38973,
+      "evaluation_eligible": 40232,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/596f7335-afa5-4cb3-80a3-a1a67b947c35/resources/ce73fbce-c63b-409a-9562-68324ec8e51c/download"
+    },
+    {
+      "quarter": "2026-Q1",
+      "source_sha256": "db1f89126a918b6524a393389dde89c3b88a967733b4f2bca56d440efba0b444",
+      "parquet_sha256": "0e940032da21be0b84206f3d65bdb0ef5eda738e86a2dcf2fbf32642dc0a61d5",
+      "source_rows": 32587,
+      "blank_rows": 1,
+      "training_eligible": 28492,
+      "evaluation_eligible": 29386,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/543ceeeb-4c3d-410e-a43a-dd2bdef1ab3c/resources/25824f74-127d-4798-9c2b-4bda4c62a53c/download"
+    },
+    {
+      "quarter": "2026-Q2",
+      "source_sha256": "83a2f1d8a6b867eb1734f4d3c6ef68a9a4d400dda06a46d7a379309c53b9f1e4",
+      "parquet_sha256": "4361841d99caf87add63756c614516f73bbc5d6e2b56bc533a10a3c6aba7633b",
+      "source_rows": 34664,
+      "blank_rows": 0,
+      "training_eligible": 30509,
+      "evaluation_eligible": 31416,
+      "official_url": "https://open.data.gov.sa/data/api/v1/datasets/34e1da80-d4cd-4d65-bdc8-a8d48a7e7ee2/resources/64f2ef20-70e5-4efd-8c91-bcd07136c370/download"
+    }
+  ]
+}

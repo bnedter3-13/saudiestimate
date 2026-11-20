@@ -1,0 +1,10 @@
+{
+  "rule": "lowest mean development primary MdAPE; ties within 0.1 pp go to the simpler model",
+  "selected": "area_hierarchical",
+  "decided_before_validation": true,
+  "mean_primary_mdape": {
+    "national": 0.7185400176074527,
+    "hierarchical": 0.285291911023744,
+    "area_hierarchical": 0.2616004762254046
+  }
+}

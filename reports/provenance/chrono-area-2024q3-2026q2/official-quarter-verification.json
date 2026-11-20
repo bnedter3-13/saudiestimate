@@ -1,0 +1,1830 @@
+{
+  "2020-Q1": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/f360086f-8356-4e89-a06d-d0bc7885df72",
+    "official_resources": [
+      {
+        "resource_id": "202a250f-f981-44c5-93cb-5f161a262239",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/f360086f-8356-4e89-a06d-d0bc7885df72/resources/202a250f-f981-44c5-93cb-5f161a262239/download",
+        "sha256": "fe863179817ad19d133f1469be19cc3b83becf6a6265e2aef67a87cb54b97eca",
+        "bytes": 10473807,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 80635,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2020-01-01",
+        "max_date": "2020-03-31",
+        "periods": {
+          "2020-Q1": 80634
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2020-Q1.csv",
+        "sha256": "fe863179817ad19d133f1469be19cc3b83becf6a6265e2aef67a87cb54b97eca",
+        "bytes": 10473807,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 80635,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2020-01-01",
+        "max_date": "2020-03-31",
+        "periods": {
+          "2020-Q1": 80634
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2020-Q2": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/76bbe761-fa5f-4a32-b957-d16c3fe937b8",
+    "official_resources": [
+      {
+        "resource_id": "017b1ff7-4d72-48d8-97c9-4381a9d1a804",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/76bbe761-fa5f-4a32-b957-d16c3fe937b8/resources/017b1ff7-4d72-48d8-97c9-4381a9d1a804/download",
+        "sha256": "c97a2792b4e402efb4df8b6dc8e570bee2101e3b1ed2310d60b7e79c6176e06d",
+        "bytes": 6471091,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 49618,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2020-04-01",
+        "max_date": "2020-06-30",
+        "periods": {
+          "2020-Q2": 49618
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2020-Q2.csv",
+        "sha256": "c97a2792b4e402efb4df8b6dc8e570bee2101e3b1ed2310d60b7e79c6176e06d",
+        "bytes": 6471091,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 49618,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2020-04-01",
+        "max_date": "2020-06-30",
+        "periods": {
+          "2020-Q2": 49618
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2020-Q3": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/ab9f7da6-ed0e-4374-ae88-00212a1e85d4",
+    "official_resources": [
+      {
+        "resource_id": "35647886-ba61-40b2-b2c2-5d0db27712ef",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/ab9f7da6-ed0e-4374-ae88-00212a1e85d4/resources/35647886-ba61-40b2-b2c2-5d0db27712ef/download",
+        "sha256": "fc1603bbed2f5235067bfeddc71a3482ad4c2cb87ddafa0abd252d66f08f0995",
+        "bytes": 8425793,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 64317,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2020-07-01",
+        "max_date": "2020-09-30",
+        "periods": {
+          "2020-Q3": 64316
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2020-Q3.csv",
+        "sha256": "fc1603bbed2f5235067bfeddc71a3482ad4c2cb87ddafa0abd252d66f08f0995",
+        "bytes": 8425793,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 64317,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2020-07-01",
+        "max_date": "2020-09-30",
+        "periods": {
+          "2020-Q3": 64316
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2020-Q4": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/ea0d756b-6340-4f8f-b6be-77b90136a459",
+    "official_resources": [
+      {
+        "resource_id": "d1ce2be3-b2c4-4a99-82d9-6528688b0b6f",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/ea0d756b-6340-4f8f-b6be-77b90136a459/resources/d1ce2be3-b2c4-4a99-82d9-6528688b0b6f/download",
+        "sha256": "caef54b6efd853bb8f6fe2bddbc9089c3c578e914900f5f73fd24f64e5f594b6",
+        "bytes": 10795258,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 82244,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2020-10-01",
+        "max_date": "2020-12-31",
+        "periods": {
+          "2020-Q4": 82243
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": []
+  },
+  "2021-Q1": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/ffc8e463-77c4-478a-b6e0-d7776c807fb1",
+    "official_resources": [
+      {
+        "resource_id": "8471a739-9571-470c-a6ae-97f57797ca25",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/ffc8e463-77c4-478a-b6e0-d7776c807fb1/resources/8471a739-9571-470c-a6ae-97f57797ca25/download",
+        "sha256": "84443bb55de3359f31f91ebeae9adc17da084028a8f6ae35c9e83d4af4aea7c3",
+        "bytes": 12199085,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 92963,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2021-01-01",
+        "max_date": "2021-03-31",
+        "periods": {
+          "2021-Q1": 92963
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": []
+  },
+  "2021-Q2": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/a16043a1-0a6e-430c-84d9-9570d0150991",
+    "official_resources": [
+      {
+        "resource_id": "53904dcd-9abd-4328-87e0-f02a032fed6c",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/a16043a1-0a6e-430c-84d9-9570d0150991/resources/53904dcd-9abd-4328-87e0-f02a032fed6c/download",
+        "sha256": "3529e082359b56c13acb49bf653ea025b3e1eca25cf00e6c01ba3d45991017c4",
+        "bytes": 8737671,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 66672,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2021-04-01",
+        "max_date": "2021-06-30",
+        "periods": {
+          "2021-Q2": 66671
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2021-Q2.csv",
+        "sha256": "3529e082359b56c13acb49bf653ea025b3e1eca25cf00e6c01ba3d45991017c4",
+        "bytes": 8737671,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 66672,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2021-04-01",
+        "max_date": "2021-06-30",
+        "periods": {
+          "2021-Q2": 66671
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2021-Q3": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/ff1354eb-a252-4af6-aa6a-48465f23cfae",
+    "official_resources": [
+      {
+        "resource_id": "e01cbb36-618a-4a0c-8205-fce89e06149c",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/ff1354eb-a252-4af6-aa6a-48465f23cfae/resources/e01cbb36-618a-4a0c-8205-fce89e06149c/download",
+        "sha256": "59dcf22fa157f46ef8045293bb2ffd2a878d3805bca0a2d2c57785f74b88fde4",
+        "bytes": 7347059,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 55911,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2021-07-01",
+        "max_date": "2021-09-30",
+        "periods": {
+          "2021-Q3": 55911
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2021-Q3.csv",
+        "sha256": "59dcf22fa157f46ef8045293bb2ffd2a878d3805bca0a2d2c57785f74b88fde4",
+        "bytes": 7347059,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 55911,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2021-07-01",
+        "max_date": "2021-09-30",
+        "periods": {
+          "2021-Q3": 55911
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2021-Q4": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/ed3fcb12-0c4d-4726-a162-ccca0b458862",
+    "official_resources": [
+      {
+        "resource_id": "cfdd5fb4-ac24-443a-831a-07aa4022472c",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/ed3fcb12-0c4d-4726-a162-ccca0b458862/resources/cfdd5fb4-ac24-443a-831a-07aa4022472c/download",
+        "sha256": "18da5b247e22eb08f88f55efdc0272d8bcf562957b8a5f2905cb7be64912d018",
+        "bytes": 8738732,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 66339,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2021-10-01",
+        "max_date": "2021-12-31",
+        "periods": {
+          "2021-Q4": 66338
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2021-Q4.csv",
+        "sha256": "18da5b247e22eb08f88f55efdc0272d8bcf562957b8a5f2905cb7be64912d018",
+        "bytes": 8738732,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 66339,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2021-10-01",
+        "max_date": "2021-12-31",
+        "periods": {
+          "2021-Q4": 66338
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2022-Q1": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/5cd85ee3-eebb-4c3c-903d-c8fdcf66dfaf",
+    "official_resources": [
+      {
+        "resource_id": "83e5b213-74f6-4ebb-9cb3-c5e37ade1f6e",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/5cd85ee3-eebb-4c3c-903d-c8fdcf66dfaf/resources/83e5b213-74f6-4ebb-9cb3-c5e37ade1f6e/download",
+        "sha256": "3e264c2bc422751cc97397a4cbd5db629a69d03333145c9ed8972f4179aba107",
+        "bytes": 9439364,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 71252,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2022-01-01",
+        "max_date": "2022-03-31",
+        "periods": {
+          "2022-Q1": 71251
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2022-Q1.csv",
+        "sha256": "3e264c2bc422751cc97397a4cbd5db629a69d03333145c9ed8972f4179aba107",
+        "bytes": 9439364,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 71252,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2022-01-01",
+        "max_date": "2022-03-31",
+        "periods": {
+          "2022-Q1": 71251
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2022-Q2": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/bb7db946-705b-46ee-82d0-d4f010c45c5d",
+    "official_resources": [
+      {
+        "resource_id": "76094f9a-b0d8-4d00-9db9-c551d48e5bd0",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/bb7db946-705b-46ee-82d0-d4f010c45c5d/resources/76094f9a-b0d8-4d00-9db9-c551d48e5bd0/download",
+        "sha256": "d1b0c12db44ccced1fd0046914c8553601721731aed9a36bd562d4394a184a51",
+        "bytes": 7018651,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 53016,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2022-04-01",
+        "max_date": "2022-06-30",
+        "periods": {
+          "2022-Q2": 53016
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2022-Q2.csv",
+        "sha256": "d1b0c12db44ccced1fd0046914c8553601721731aed9a36bd562d4394a184a51",
+        "bytes": 7018651,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 53016,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2022-04-01",
+        "max_date": "2022-06-30",
+        "periods": {
+          "2022-Q2": 53016
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2022-Q3": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/79ae5941-a23e-424a-8af1-0c0501691dba",
+    "official_resources": [
+      {
+        "resource_id": "b7b37008-97c0-4d48-9a9f-9014c9942dc7",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/79ae5941-a23e-424a-8af1-0c0501691dba/resources/b7b37008-97c0-4d48-9a9f-9014c9942dc7/download",
+        "sha256": "51ca2842247d5dbab19dccf1ab11bf5f52bb2d6730ac3663586c98e2104dd388",
+        "bytes": 6089274,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 45976,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2022-07-01",
+        "max_date": "2022-09-30",
+        "periods": {
+          "2022-Q3": 45976
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2022-Q3.csv",
+        "sha256": "51ca2842247d5dbab19dccf1ab11bf5f52bb2d6730ac3663586c98e2104dd388",
+        "bytes": 6089274,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 45976,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2022-07-01",
+        "max_date": "2022-09-30",
+        "periods": {
+          "2022-Q3": 45976
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2022-Q4": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/3ca33a02-3ba2-497a-a331-a0f7442009f7",
+    "official_resources": [
+      {
+        "resource_id": "34a44a8c-6742-4b43-875f-4bc806e6836f",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/3ca33a02-3ba2-497a-a331-a0f7442009f7/resources/34a44a8c-6742-4b43-875f-4bc806e6836f/download",
+        "sha256": "7903616209a25439306b7d268f1e843be1e58ce67dce6cc9196fa257c27ebece",
+        "bytes": 5765491,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 43512,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2022-10-01",
+        "max_date": "2022-12-31",
+        "periods": {
+          "2022-Q4": 43511
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2022-Q4.csv",
+        "sha256": "7903616209a25439306b7d268f1e843be1e58ce67dce6cc9196fa257c27ebece",
+        "bytes": 5765491,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 43512,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2022-10-01",
+        "max_date": "2022-12-31",
+        "periods": {
+          "2022-Q4": 43511
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2023-Q1": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/ed818df9-71ec-4cd7-99ea-8613405e9684",
+    "official_resources": [
+      {
+        "resource_id": "c1c42fc6-74ae-468f-bee4-142b587a30b6",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/ed818df9-71ec-4cd7-99ea-8613405e9684/resources/c1c42fc6-74ae-468f-bee4-142b587a30b6/download",
+        "sha256": "9202daf6c951252a88c0702e152e23cc1d11dab14eaeba067a41695f97d5cd6c",
+        "bytes": 7224713,
+        "columns": 13,
+        "header": [
+          "رقم مرجعي",
+          "المنطقة",
+          "المدينة",
+          "الحي",
+          "المخطط",
+          "رقم القطعة",
+          "التاريخ",
+          "تصنيف العقار",
+          "نوع العقار",
+          "عدد العقارات",
+          "السعر بالريال السعودي",
+          "المساحة ",
+          "سعر المتر المربع"
+        ],
+        "rows": 44091,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2023-01-01",
+        "max_date": "2023-03-31",
+        "periods": {
+          "2023-Q1": 44091
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2023-Q1.csv",
+        "sha256": "9202daf6c951252a88c0702e152e23cc1d11dab14eaeba067a41695f97d5cd6c",
+        "bytes": 7224713,
+        "columns": 13,
+        "header": [
+          "رقم مرجعي",
+          "المنطقة",
+          "المدينة",
+          "الحي",
+          "المخطط",
+          "رقم القطعة",
+          "التاريخ",
+          "تصنيف العقار",
+          "نوع العقار",
+          "عدد العقارات",
+          "السعر بالريال السعودي",
+          "المساحة ",
+          "سعر المتر المربع"
+        ],
+        "rows": 44091,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2023-01-01",
+        "max_date": "2023-03-31",
+        "periods": {
+          "2023-Q1": 44091
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2023-Q2": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/35840b98-250d-4e50-bc8a-b561aa3de026",
+    "official_resources": [
+      {
+        "resource_id": "1f79755e-ba64-4d43-a015-f7030fb634bf",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/35840b98-250d-4e50-bc8a-b561aa3de026/resources/1f79755e-ba64-4d43-a015-f7030fb634bf/download",
+        "sha256": "bb79c8500b0d9f9d165c8be8bded851d37063384b6bda197faeff63f65b48822",
+        "bytes": 5575645,
+        "columns": 11,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "نوع العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 38811,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2023-04-01",
+        "max_date": "2023-06-30",
+        "periods": {
+          "2023-Q2": 38811
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2023-Q2.csv",
+        "sha256": "bb79c8500b0d9f9d165c8be8bded851d37063384b6bda197faeff63f65b48822",
+        "bytes": 5575645,
+        "columns": 11,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "نوع العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 38811,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2023-04-01",
+        "max_date": "2023-06-30",
+        "periods": {
+          "2023-Q2": 38811
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2023-Q3": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/a530f315-f5b7-4693-9d12-e46c7208cb18",
+    "official_resources": [
+      {
+        "resource_id": "445d6982-3b87-4ce3-aaed-0d2687fd262f",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/a530f315-f5b7-4693-9d12-e46c7208cb18/resources/445d6982-3b87-4ce3-aaed-0d2687fd262f/download",
+        "sha256": "614953b99e92ac70e2089519a34c5132d78b75df077c57f760a1cf2334553fc7",
+        "bytes": 6912050,
+        "columns": 11,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "نوع العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 48545,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2023-07-01",
+        "max_date": "2023-09-30",
+        "periods": {
+          "2023-Q3": 48545
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2023-Q3.csv",
+        "sha256": "614953b99e92ac70e2089519a34c5132d78b75df077c57f760a1cf2334553fc7",
+        "bytes": 6912050,
+        "columns": 11,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "نوع العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 48545,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2023-07-01",
+        "max_date": "2023-09-30",
+        "periods": {
+          "2023-Q3": 48545
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2023-Q4": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/e0e477d7-753d-4fee-98de-a474987079e6",
+    "official_resources": [
+      {
+        "resource_id": "b9df9302-e8ad-43e8-9ce1-3fafc6cf20d9",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/e0e477d7-753d-4fee-98de-a474987079e6/resources/b9df9302-e8ad-43e8-9ce1-3fafc6cf20d9/download",
+        "sha256": "f1472143f5e3fa4aa3d85bf7d7dd06cf21230229fcfb79a45ee6266a955bc1b6",
+        "bytes": 6837074,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 52342,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2023-10-01",
+        "max_date": "2023-12-31",
+        "periods": {
+          "2023-Q4": 52341
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2023-Q4.csv",
+        "sha256": "f1472143f5e3fa4aa3d85bf7d7dd06cf21230229fcfb79a45ee6266a955bc1b6",
+        "bytes": 6837074,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 52342,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2023-10-01",
+        "max_date": "2023-12-31",
+        "periods": {
+          "2023-Q4": 52341
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2024-Q1": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/bb9624d4-17f1-446e-b14b-44604f9939d0",
+    "official_resources": [
+      {
+        "resource_id": "6d9534ac-7ce6-4ce0-b24d-bfb8b85684d6",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/bb9624d4-17f1-446e-b14b-44604f9939d0/resources/6d9534ac-7ce6-4ce0-b24d-bfb8b85684d6/download",
+        "sha256": "9a75ed611f68abef249cdab9c48bcb6a8f82e90225385e16976fe6a6854f18e0",
+        "bytes": 7737267,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 59099,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2024-01-01",
+        "max_date": "2024-03-31",
+        "periods": {
+          "2024-Q1": 59099
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      },
+      {
+        "resource_id": "f2b39a67-9b1d-4685-bc1e-af8a9f0fb50c",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/bb9624d4-17f1-446e-b14b-44604f9939d0/resources/f2b39a67-9b1d-4685-bc1e-af8a9f0fb50c/download",
+        "sha256": "9a75ed611f68abef249cdab9c48bcb6a8f82e90225385e16976fe6a6854f18e0",
+        "bytes": 7737267,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 59099,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2024-01-01",
+        "max_date": "2024-03-31",
+        "periods": {
+          "2024-Q1": 59099
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2024-Q1.csv",
+        "sha256": "9a75ed611f68abef249cdab9c48bcb6a8f82e90225385e16976fe6a6854f18e0",
+        "bytes": 7737267,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 59099,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2024-01-01",
+        "max_date": "2024-03-31",
+        "periods": {
+          "2024-Q1": 59099
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2024-Q2": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/ec57c751-35c1-457c-b770-1b912bb0c705",
+    "official_resources": [
+      {
+        "resource_id": "1a59c07f-ecd3-4419-ab5a-4fa5cec3d516",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/ec57c751-35c1-457c-b770-1b912bb0c705/resources/1a59c07f-ecd3-4419-ab5a-4fa5cec3d516/download",
+        "sha256": "ec63e815af6d02285bd993989996afcc099fb494c8d0051bfc27c842d775c68c",
+        "bytes": 6332354,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 48272,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2024-04-01",
+        "max_date": "2024-06-30",
+        "periods": {
+          "2024-Q2": 48271
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      },
+      {
+        "resource_id": "e8b31293-b9c8-4587-8c02-3a6ef4993e04",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/ec57c751-35c1-457c-b770-1b912bb0c705/resources/e8b31293-b9c8-4587-8c02-3a6ef4993e04/download",
+        "sha256": "ec63e815af6d02285bd993989996afcc099fb494c8d0051bfc27c842d775c68c",
+        "bytes": 6332354,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 48272,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2024-04-01",
+        "max_date": "2024-06-30",
+        "periods": {
+          "2024-Q2": 48271
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2024-Q2.csv",
+        "sha256": "ec63e815af6d02285bd993989996afcc099fb494c8d0051bfc27c842d775c68c",
+        "bytes": 6332354,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 48272,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2024-04-01",
+        "max_date": "2024-06-30",
+        "periods": {
+          "2024-Q2": 48271
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2024-Q3": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/b6ee330e-9bb0-4174-ad94-42dd27faadf0",
+    "official_resources": [
+      {
+        "resource_id": "ae3adc2d-63d8-45f1-bc91-67509b5ce3a3",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/b6ee330e-9bb0-4174-ad94-42dd27faadf0/resources/ae3adc2d-63d8-45f1-bc91-67509b5ce3a3/download",
+        "sha256": "ebe150d3fca4dd43e69e3e5825182dc0c2378ea0abbdbb540b63985d9f1eac83",
+        "bytes": 9015835,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 69021,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2024-07-01",
+        "max_date": "2024-09-30",
+        "periods": {
+          "2024-Q3": 69020
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2024-Q3.csv",
+        "sha256": "ebe150d3fca4dd43e69e3e5825182dc0c2378ea0abbdbb540b63985d9f1eac83",
+        "bytes": 9015835,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 69021,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2024-07-01",
+        "max_date": "2024-09-30",
+        "periods": {
+          "2024-Q3": 69020
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2024-Q4": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/65b73189-cd27-4afa-9afd-b3a62ccdafaa",
+    "official_resources": [
+      {
+        "resource_id": "03a04085-293a-4c7a-af05-93cabc3d4e0e",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/65b73189-cd27-4afa-9afd-b3a62ccdafaa/resources/03a04085-293a-4c7a-af05-93cabc3d4e0e/download",
+        "sha256": "f7a12d5d4708566af287bde6cb0f9b34076da9b72cfcf7d36ec4286c6638c9bd",
+        "bytes": 9548541,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 72939,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2024-10-01",
+        "max_date": "2024-12-31",
+        "periods": {
+          "2024-Q4": 72938
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2024-Q4.csv",
+        "sha256": "f7a12d5d4708566af287bde6cb0f9b34076da9b72cfcf7d36ec4286c6638c9bd",
+        "bytes": 9548541,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 72939,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2024-10-01",
+        "max_date": "2024-12-31",
+        "periods": {
+          "2024-Q4": 72938
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      },
+      {
+        "path": "/Users/bk/conductor/workspaces/saudiestimate/buffalo/data/raw/MOJ-Sales-2024-Q4.csv",
+        "sha256": "f7a12d5d4708566af287bde6cb0f9b34076da9b72cfcf7d36ec4286c6638c9bd",
+        "bytes": 9548541,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 72939,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2024-10-01",
+        "max_date": "2024-12-31",
+        "periods": {
+          "2024-Q4": 72938
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2025-Q1": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/0fd9a088-8bd9-4d8a-8d69-63eac103238d",
+    "official_resources": [
+      {
+        "resource_id": "5121cedb-4ce3-4628-b09f-d53b1d651471",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/0fd9a088-8bd9-4d8a-8d69-63eac103238d/resources/5121cedb-4ce3-4628-b09f-d53b1d651471/download",
+        "sha256": "1791ffb992ba7790b8ff541c6adc52b70b1fa5e0bdbe95a480e228e25b0b4f79",
+        "bytes": 8629226,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 65729,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2025-01-01",
+        "max_date": "2025-03-31",
+        "periods": {
+          "2025-Q1": 65728
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2025-Q1.csv",
+        "sha256": "1791ffb992ba7790b8ff541c6adc52b70b1fa5e0bdbe95a480e228e25b0b4f79",
+        "bytes": 8629226,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 65729,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2025-01-01",
+        "max_date": "2025-03-31",
+        "periods": {
+          "2025-Q1": 65728
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      },
+      {
+        "path": "/Users/bk/conductor/workspaces/saudiestimate/buffalo/data/raw/MOJ-Sales-2025-Q1.csv",
+        "sha256": "1791ffb992ba7790b8ff541c6adc52b70b1fa5e0bdbe95a480e228e25b0b4f79",
+        "bytes": 8629226,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 65729,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2025-01-01",
+        "max_date": "2025-03-31",
+        "periods": {
+          "2025-Q1": 65728
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2025-Q2": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/ad218919-2014-4917-a85d-d4ec1a43c050",
+    "official_resources": [
+      {
+        "resource_id": "99eb8144-610d-4460-9d4d-54372a659c23",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/ad218919-2014-4917-a85d-d4ec1a43c050/resources/99eb8144-610d-4460-9d4d-54372a659c23/download",
+        "sha256": "de0d53a171a05f4af6a15817df15b3239e1f5d337fedf44c80af76d2ff828b97",
+        "bytes": 5653283,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 42518,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2025-04-01",
+        "max_date": "2025-06-30",
+        "periods": {
+          "2025-Q2": 42518
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/conductor/workspaces/saudiestimate/buffalo/data/raw/MOJ-Sales-2025-Q2.csv",
+        "sha256": "de0d53a171a05f4af6a15817df15b3239e1f5d337fedf44c80af76d2ff828b97",
+        "bytes": 5653283,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 42518,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2025-04-01",
+        "max_date": "2025-06-30",
+        "periods": {
+          "2025-Q2": 42518
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2025-Q3": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/5948497a-d84f-45a4-944c-50c59cff9629",
+    "official_resources": [
+      {
+        "resource_id": "0c60620f-fc62-4994-8bbb-b25bc79ee74a",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/5948497a-d84f-45a4-944c-50c59cff9629/resources/0c60620f-fc62-4994-8bbb-b25bc79ee74a/download",
+        "sha256": "37388aebd1bdb7e31d80c6316867c3ba04121fb70deefd5c310aa6397b2dee5a",
+        "bytes": 6521815,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 48820,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2025-07-01",
+        "max_date": "2025-09-30",
+        "periods": {
+          "2025-Q3": 48820
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2025-Q3.csv",
+        "sha256": "37388aebd1bdb7e31d80c6316867c3ba04121fb70deefd5c310aa6397b2dee5a",
+        "bytes": 6521815,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 48820,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2025-07-01",
+        "max_date": "2025-09-30",
+        "periods": {
+          "2025-Q3": 48820
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      },
+      {
+        "path": "/Users/bk/conductor/workspaces/saudiestimate/buffalo/data/raw/MOJ-Sales-2025-Q3.csv",
+        "sha256": "37388aebd1bdb7e31d80c6316867c3ba04121fb70deefd5c310aa6397b2dee5a",
+        "bytes": 6521815,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 48820,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2025-07-01",
+        "max_date": "2025-09-30",
+        "periods": {
+          "2025-Q3": 48820
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2025-Q4": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/596f7335-afa5-4cb3-80a3-a1a67b947c35",
+    "official_resources": [
+      {
+        "resource_id": "ce73fbce-c63b-409a-9562-68324ec8e51c",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/596f7335-afa5-4cb3-80a3-a1a67b947c35/resources/ce73fbce-c63b-409a-9562-68324ec8e51c/download",
+        "sha256": "0af69b0962325d60fa2990fea45c525a9cc3ef68d4b9c5ef2c19b611d39d49a1",
+        "bytes": 5945523,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 44490,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2025-10-01",
+        "max_date": "2025-12-31",
+        "periods": {
+          "2025-Q4": 44490
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2025-Q4.csv",
+        "sha256": "0af69b0962325d60fa2990fea45c525a9cc3ef68d4b9c5ef2c19b611d39d49a1",
+        "bytes": 5945523,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 44490,
+        "blank_rows": 0,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2025-10-01",
+        "max_date": "2025-12-31",
+        "periods": {
+          "2025-Q4": 44490
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "2026-Q1": {
+    "dataset_url": "https://open.data.gov.sa/en/datasets/view/543ceeeb-4c3d-410e-a43a-dd2bdef1ab3c",
+    "official_resources": [
+      {
+        "resource_id": "25824f74-127d-4798-9c2b-4bda4c62a53c",
+        "url": "https://open.data.gov.sa/data/api/v1/datasets/543ceeeb-4c3d-410e-a43a-dd2bdef1ab3c/resources/25824f74-127d-4798-9c2b-4bda4c62a53c/download",
+        "sha256": "db1f89126a918b6524a393389dde89c3b88a967733b4f2bca56d440efba0b444",
+        "bytes": 4353377,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 32587,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2026-01-01",
+        "max_date": "2026-03-31",
+        "periods": {
+          "2026-Q1": 32586
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0
+      }
+    ],
+    "local_files": [
+      {
+        "path": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2026-Q1.csv",
+        "sha256": "db1f89126a918b6524a393389dde89c3b88a967733b4f2bca56d440efba0b444",
+        "bytes": 4353377,
+        "columns": 10,
+        "header": [
+          "المنطقة",
+          "المدينة",
+          "المدينة / الحي",
+          "الرقم المرجعي للصفقة",
+          "تاريخ الصفقة ميلادي",
+          "تاريخ الصفقة هجري",
+          "تصنيف العقار",
+          "عدد العقارات",
+          "السعر",
+          "المساحة"
+        ],
+        "rows": 32587,
+        "blank_rows": 1,
+        "bad_width_rows": 0,
+        "bad_date_rows": 0,
+        "min_date": "2026-01-01",
+        "max_date": "2026-03-31",
+        "periods": {
+          "2026-Q1": 32586
+        },
+        "duplicate_reference_values": 0,
+        "duplicate_reference_extra_rows": 0,
+        "official_exact_match": true,
+        "date_matches_label": true
+      }
+    ]
+  },
+  "quarantined_mislabeled_file": {
+    "path": "/Users/bk/saudiestimate/data/quarantine/mislabeled-2025-q2-contains-2024-q2/MOJ-Sales-2025-Q2.csv",
+    "sha256": "8f9a072f5e20e14feab43fb3e4e6fc9a7490f24efce9798512329181b037c3f0",
+    "bytes": 6239510,
+    "columns": 10,
+    "header": [
+      "المنطقة",
+      "المدينة",
+      "المدينة / الحي",
+      "الرقم المرجعي للصفقة",
+      "تاريخ الصفقة ميلادي",
+      "تاريخ الصفقة هجري",
+      "تصنيف العقار",
+      "عدد العقارات",
+      "السعر",
+      "المساحة"
+    ],
+    "rows": 47518,
+    "blank_rows": 0,
+    "bad_width_rows": 0,
+    "bad_date_rows": 0,
+    "min_date": "2024-04-01",
+    "max_date": "2024-06-30",
+    "periods": {
+      "2024-Q2": 47518
+    },
+    "duplicate_reference_values": 0,
+    "duplicate_reference_extra_rows": 0
+  }
+}

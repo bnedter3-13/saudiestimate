@@ -1,0 +1,5 @@
+﻿level,n,n_predicted,coverage,mdape,within_20pct,median_pct_error,within_10pct
+district_area,23049,23049,1,0.235041,0.455855,0,0.274112
+city,5607,5607,1,0.602519,0.155877,-0.0233401,0.0841805
+district,2756,2756,1,0.495278,0.231858,-0.0849632,0.125544
+region,4,4,1,2.00519,0.5,1.92976,0.25

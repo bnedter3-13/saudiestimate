@@ -1,0 +1,39 @@
+{
+  "verified_at_utc": "2026-11-20T13:53:45.309916+00:00",
+  "publisher": "Saudi Ministry of Justice via open.data.gov.sa",
+  "method": "Official CSV downloaded via the portal resource endpoint; its SHA-256 and byte length matched the local raw CSV. Date range and row count were checked from the local file without inspecting 2026-Q3 prices.",
+  "quarters": {
+    "2026-Q2": {
+      "dataset_id": "34e1da80-d4cd-4d65-bdc8-a8d48a7e7ee2",
+      "resource_id": "64f2ef20-70e5-4efd-8c91-bcd07136c370",
+      "official_download_url": "https://open.data.gov.sa/data/api/v1/datasets/34e1da80-d4cd-4d65-bdc8-a8d48a7e7ee2/resources/64f2ef20-70e5-4efd-8c91-bcd07136c370/download",
+      "official_sha256": "83a2f1d8a6b867eb1734f4d3c6ef68a9a4d400dda06a46d7a379309c53b9f1e4",
+      "local_file": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2026-Q2.csv",
+      "local_sha256": "83a2f1d8a6b867eb1734f4d3c6ef68a9a4d400dda06a46d7a379309c53b9f1e4",
+      "bytes": 4626778,
+      "rows_verified_from_local": 34664,
+      "date_range_verified_from_local": [
+        "2026-04-01",
+        "2026-06-30"
+      ],
+      "exact_byte_match": true,
+      "publisher_metadata_url": "https://open.data.gov.sa/api/datasets/34e1da80-d4cd-4d65-bdc8-a8d48a7e7ee2"
+    },
+    "2026-Q3": {
+      "dataset_id": "7f7def72-977f-4bc2-a7b4-e60e87507252",
+      "resource_id": "9719bb0a-3268-4553-99bb-073c072189df",
+      "official_download_url": "https://open.data.gov.sa/data/api/v1/datasets/7f7def72-977f-4bc2-a7b4-e60e87507252/resources/9719bb0a-3268-4553-99bb-073c072189df/download",
+      "official_sha256": "aa290f55c0152050050422ad2041e222b692e1e1c50a39c461ba128459a4aff1",
+      "local_file": "/Users/bk/saudiestimate/data/raw/MOJ-Sales-2026-Q3.csv",
+      "local_sha256": "aa290f55c0152050050422ad2041e222b692e1e1c50a39c461ba128459a4aff1",
+      "bytes": 4016421,
+      "rows_verified_from_local": 30348,
+      "date_range_verified_from_local": [
+        "2026-07-01",
+        "2026-09-30"
+      ],
+      "exact_byte_match": true,
+      "publisher_metadata_url": "https://open.data.gov.sa/api/datasets/7f7def72-977f-4bc2-a7b4-e60e87507252"
+    }
+  }
+}

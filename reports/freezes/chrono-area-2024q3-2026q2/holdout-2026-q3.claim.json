@@ -1,0 +1,10 @@
+{
+  "holdout": "2026-Q3",
+  "freeze_id": "chrono-area-2024q3-2026q2",
+  "status": "completed",
+  "claimed_at": "2026-11-21T11:54:54.112255+00:00",
+  "raw_sha256": "aa290f55c0152050050422ad2041e222b692e1e1c50a39c461ba128459a4aff1",
+  "freeze_json_sha256": "fba4e75bffa9fa47fb1d6b476b662c92826e775433e1688ca73b5e32efae234d",
+  "completed_at": "2026-11-21T11:54:57.124560+00:00",
+  "report_sha256": "e032e14c1f36f0037361259edd5dd5c6dd9769ae246cd8c0e6f612ea1fd26df4"
+}

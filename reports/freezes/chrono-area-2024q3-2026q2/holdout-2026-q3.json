@@ -1,0 +1,161 @@
+{
+  "holdout": "2026-Q3",
+  "freeze_id": "chrono-area-2024q3-2026q2",
+  "selected_model": "area_hierarchical",
+  "source": {
+    "raw_sha256": "aa290f55c0152050050422ad2041e222b692e1e1c50a39c461ba128459a4aff1",
+    "processed_sha256": "6dadb665abe7883d3f40a54be21ef188e61e5e81476d8d3d42240f5833f7cb55"
+  },
+  "counts": {
+    "source_rows": 30348,
+    "blank_rows": 0,
+    "non_blank": 30348,
+    "training_eligible": 26460,
+    "primary_eval": 27785,
+    "filtered_eval": 26460,
+    "date_min": "2026-07-01",
+    "date_max": "2026-09-30"
+  },
+  "evaluation_exclusions": {
+    "out_of_scope_class": 2472,
+    "multi_property": 179,
+    "unknown_class": 1
+  },
+  "metrics": {
+    "area_hierarchical": {
+      "primary": {
+        "n": 27785,
+        "n_predicted": 27785,
+        "coverage": 1.0,
+        "mdape": 0.31125,
+        "within_20pct": 0.38815907863955373,
+        "median_pct_error": 0.040000000000000036,
+        "within_10pct": 0.23102393377721792
+      },
+      "filtered": {
+        "n": 26460,
+        "n_predicted": 26460,
+        "coverage": 1.0,
+        "mdape": 0.29076929361808646,
+        "within_20pct": 0.4030612244897959,
+        "median_pct_error": 0.024512592305306224,
+        "within_10pct": 0.24217687074829933
+      }
+    },
+    "national": {
+      "primary": {
+        "n": 27785,
+        "n_predicted": 27785,
+        "coverage": 1.0,
+        "mdape": 0.8612466666666667,
+        "within_20pct": 0.08515385999640093,
+        "median_pct_error": 0.8055555555555554,
+        "within_10pct": 0.04876732049667087
+      },
+      "filtered": {
+        "n": 26460,
+        "n_predicted": 26460,
+        "coverage": 1.0,
+        "mdape": 0.8231982373800584,
+        "within_20pct": 0.0891156462585034,
+        "median_pct_error": 0.625,
+        "within_10pct": 0.05102040816326531
+      }
+    },
+    "hierarchical": {
+      "primary": {
+        "n": 27785,
+        "n_predicted": 27785,
+        "coverage": 1.0,
+        "mdape": 0.3392857142857142,
+        "within_20pct": 0.35328414612200826,
+        "median_pct_error": 0.04795679453266577,
+        "within_10pct": 0.20223141983084397
+      },
+      "filtered": {
+        "n": 26460,
+        "n_predicted": 26460,
+        "coverage": 1.0,
+        "mdape": 0.32223102658918823,
+        "within_20pct": 0.3660241874527589,
+        "median_pct_error": 0.029086465911024817,
+        "within_10pct": 0.21118669690098263
+      }
+    }
+  },
+  "twins": {
+    "reference_id_overlap_with_training": 0,
+    "primary_rows": 27785,
+    "twin_prev": 3068,
+    "twin_prev_metrics": {
+      "twin": {
+        "n": 3068,
+        "n_predicted": 3068,
+        "coverage": 1.0,
+        "mdape": 0.19999999999999996,
+        "within_20pct": 0.5058670143415906,
+        "median_pct_error": 0.04471117556812443,
+        "within_10pct": 0.35658409387222945
+      },
+      "not_twin": {
+        "n": 24717,
+        "n_predicted": 24717,
+        "coverage": 1.0,
+        "mdape": 0.3292727972297036,
+        "within_20pct": 0.37354856981025203,
+        "median_pct_error": 0.038980509745127456,
+        "within_10pct": 0.215438766840636
+      }
+    },
+    "twin_any": 5712,
+    "twin_any_metrics": {
+      "twin": {
+        "n": 5712,
+        "n_predicted": 5712,
+        "coverage": 1.0,
+        "mdape": 0.19999999999999996,
+        "within_20pct": 0.5026260504201681,
+        "median_pct_error": 0.04166666666666674,
+        "within_10pct": 0.344187675070028
+      },
+      "not_twin": {
+        "n": 22073,
+        "n_predicted": 22073,
+        "coverage": 1.0,
+        "mdape": 0.34729411764705875,
+        "within_20pct": 0.3585375798486839,
+        "median_pct_error": 0.039281405014077064,
+        "within_10pct": 0.20173968196439088
+      }
+    }
+  },
+  "bootstrap": {
+    "reps": 1000,
+    "seed": 20261120,
+    "groups": 3371,
+    "mdape_ci": {
+      "area_hierarchical": [
+        0.2823349818207242,
+        0.34999999999999987
+      ],
+      "national": [
+        0.7951882809441729,
+        1.2750933908045976
+      ],
+      "hierarchical": [
+        0.3082278461327002,
+        0.3747590121922249
+      ]
+    },
+    "diff_ci": {
+      "area_hierarchical - national": [
+        -0.9467631595172852,
+        -0.484263904586013
+      ],
+      "area_hierarchical - hierarchical": [
+        -0.0386301385146817,
+        -0.01711031877460726
+      ]
+    }
+  }
+}

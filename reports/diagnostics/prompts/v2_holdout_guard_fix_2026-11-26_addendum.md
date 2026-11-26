@@ -1,0 +1,19 @@
+# SaudiEstimate - addendum to committed v2 holdout guard fix prompt (2026-11-26)
+
+This addendum replaces the Objective and Implementation sections of `reports/diagnostics/prompts/v2_holdout_guard_fix_2026-11-26.md` (commit `7f9fcfe0ee3b40bddf4408caeeb9f3a5ca14f651`) wherever they refer to changing frozen `ingest_v2.py` or directly testing its changed behavior. It follows `reports/audit/decisions_addendum_2026-11-26_entrypoint.md`. All safety boundaries in the original prompt remain in force. The user commits this addendum before execution. The executor does not stage or commit.
+
+The original prompt incorrectly requested edits to frozen `src/saudiestimate/ingest_v2.py`. Do not edit it. Do not edit any file listed in the freeze's `code_sha256`, the freeze manifests, `config.py`, `tests/test_baseline.py`, or the committed decision and prompt files. If Git metadata is inaccessible in the connected workspace, accept the user's supplied prompt commit hashes; do not stop solely because `.git` is outside the connected folder.
+
+## Replacement implementation
+
+1. Add `src/saudiestimate/ingest_v2_run.py` as the explicit post-freeze v2 entry point, with its own `run()` and CLI. Compose frozen `ingest_v2` parsing, checksum, summary, and output helpers without calling frozen `ingest_v2.run()`, which still applies the legacy 2025-Q2 guard. Do not mutate `V2_RESERVED_HOLDOUTS` to bypass a guard.
+2. Before any source existence check, open, hash, or copy, validate the declared file name, destination, and `source` file or directory. Reject recognizable 2026-Q3 variants such as `2026-Q3`, `2026-q3`, and `2026_q3`, including variants in resolved symbolic-link targets. Reject a mismatch between the declared quarter and a quarter explicitly present in the source path. Evaluate `V2_RESERVED_HOLDOUTS | {"2026-Q3"}` at call time for the new entry point; the fixed quarter is the safety invariant documented in the decision addendum. Keep a before-I/O 2026-Q3 guard even when another option is supplied. Do not claim path validation can detect arbitrary renamed or hard-linked copies.
+3. The new entry point, not `python -m saudiestimate.ingest_v2`, is the path that permits ordinary 2025-Q2 ingestion and training eligibility. Require the same audited or explicitly supplied source SHA-256 verification as the frozen helper. The old command and direct calls to frozen `ingest_v2.ingest_csv()` keep their historical behavior and limitations; do not report them as repaired. Make CLI help state the new command and its guard clearly; omit a misleading `--final-holdout` override, or if compatibility requires it, ensure it never bypasses 2026-Q3.
+4. Add focused tests using only synthetic temporary inputs. Show a valid 2025-Q2 row can reach the new entry point without a holdout error and remain training-eligible; a real project file is never used. Show every recognizable 2026-Q3 name/source variant is rejected by the new entry point before any hash/open/copy, including a `2025-Q1` declared name with a `2026-Q3` source path and with a symlink to that path. The original prompt's request for changed behavior in frozen `ingest_v2.ingest_csv()` is withdrawn. Retain the existing historical baseline test and the one-time frozen runner tests. Run the freeze tripwire test and focused v2 tests; report exact commands and results.
+5. Run the byte scan on changed files. Report the file list, diff, tests, and limitations. Leave implementation changes uncommitted for the user.
+
+No actual 2026-Q3 data file may be opened, hashed, or copied. Tests may use nonexistent paths bearing that name to prove refusal. Work in a source environment where real 2026-Q3 data is absent or inaccessible. If that cannot be established, stop before tests that might follow a source path.
+
+## Unexpected
+
+Record any new mismatch or safety limitation. If implementing the new entry point would require editing frozen code or opening protected data, stop and explain why.

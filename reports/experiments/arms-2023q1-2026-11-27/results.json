@@ -1,0 +1,166 @@
+{
+  "experiment": "arms-2023q1-2026-11-27",
+  "input_dir": "/Users/bk/arms_input",
+  "input_sha256": {
+    "processed": {
+      "2020-Q1": "ea755c865632110c194edd1c8a6fd42e4b2be79da62ae691701e500b32cf893a",
+      "2020-Q2": "19008d34683db4ae83d15e329b9efb4bce60853fa8e5756f13ef49d174ac56b2",
+      "2020-Q3": "acada73d39811b6be82b68dbe63934d006d17741f73f0d679e3e9a4969e1dd0b",
+      "2020-Q4": "17c20ebf3bcde75e74a431fb223d8d67986020749c6b00b2d3ad786c142f9291",
+      "2021-Q1": "fbb8ccb5a03781cb5b04feb12d58a6e6e1d733dfcec32f249956578e0513c089",
+      "2021-Q2": "680782c692d3eb27b7f3ff0e08a276e17f127c90cf16b1c4fa4fe65ccb0bc356",
+      "2021-Q3": "58cd376584ffc1a0e7aea91dbe4bc09180655c5b79d15d97c81a40b8b93c3f38",
+      "2021-Q4": "9331fe5f4fa81a73cdef184bc8b7dbd222b48934a0e65647bffca025742aa9a9",
+      "2022-Q1": "651317a13c8a8511005ed5260177af6c2c7d41c54a115b0f50e0a1dbeeb9cd96",
+      "2022-Q2": "7f67e161dc9df30374c9ebebf5988173b6b5884cd705da1f0ee4cf657aa0c650",
+      "2022-Q3": "44f50622bbf6d599a7445a6c3da6cab10ffe1425ef3e089ba9a388a84c0eeb3f",
+      "2022-Q4": "af79fa85dd02a12111fd789bd055ae51979d6b050302f8f239a18c5ca3e9124b",
+      "2023-Q1": "00cb2b35499c72eb6bfad8c39f55d578b4bcbfc6876ecf3f431c1b2d9f70c399",
+      "2023-Q2": "fd574a8274510fbceaea6db4e0c742634d8a26b2b901276563a125e2234cb25d",
+      "2023-Q3": "4535371c43c529fe8f7f192ab3dd5e0bbacc9776b82944b7dc0d6e8646ba82fd",
+      "2023-Q4": "8e681f6261408369e5269d10095bc10d548787b2540f5f96c19aba9529a088f2",
+      "2024-Q1": "2af78fa4766fe1f7124add584dada833fd9c52fc5538990b743ce2365e28e626",
+      "2024-Q2": "066867ae9a189553ec131539612baae2fc1c9a26cfde54661adb80177d92e0df",
+      "2024-Q3": "cb0d744763848061b3ebae8d6995fb6c7ef7d18ebb18f8399bc54f21cdf5a284",
+      "2024-Q4": "680064423b49fd5649e34efb8c162197e094376974bc62b41e8b6446bfb7b017"
+    },
+    "raw_2023_q1": "9202daf6c951252a88c0702e152e23cc1d11dab14eaeba067a41695f97d5cd6c"
+  },
+  "entry_point": {
+    "chrono_experiment.CANDIDATES['area_hierarchical']": "src/saudiestimate/chrono_experiment.py:188-191",
+    "area_baseline.fit_area_model": "src/saudiestimate/area_baseline.py:32-44",
+    "area_baseline.predict_area_model": "src/saudiestimate/area_baseline.py:47-68"
+  },
+  "baseline_guard_mismatches": {
+    "2020-Q1": 0,
+    "2020-Q2": 0,
+    "2020-Q3": 0,
+    "2020-Q4": 0,
+    "2021-Q1": 0,
+    "2021-Q2": 0,
+    "2021-Q3": 0,
+    "2021-Q4": 0,
+    "2022-Q1": 0,
+    "2022-Q2": 0,
+    "2022-Q3": 0,
+    "2022-Q4": 0,
+    "2023-Q1": 0,
+    "2023-Q2": 0,
+    "2023-Q3": 0,
+    "2023-Q4": 0
+  },
+  "amendment2_checks": {
+    "changed": 5389,
+    "entered_training_scope": 5389,
+    "not_entered": 0,
+    "not_entered_by_condition": {
+      "property_count != 1": 0,
+      "price_per_m2 missing or non-positive": 0,
+      "property_class not in HIER_RULES.classes": 0
+    },
+    "note": "conditions overlap when a row fails more than one"
+  },
+  "evaluation_rows": 218287,
+  "evaluation_districts": 5880,
+  "seeds": [
+    20261124,
+    20261125,
+    20261126
+  ],
+  "reps_per_seed": 2000,
+  "python": "3.11.7",
+  "pandas": "3.1.0",
+  "numpy": "2.4.6",
+  "unexpected": [],
+  "arms": {
+    "A": {
+      "mdape_full": 0.34639999999999993
+    },
+    "a": {
+      "changed_2023q1_rows": 5389,
+      "affected_n": 71456,
+      "mdape_full": 0.3437772449670369,
+      "d_full_pp": -0.26227550329630533,
+      "mdape_affected": 0.24226484536851367,
+      "mdape_A_affected": 0.24641460234680568,
+      "d_affected_pp": -0.41497569782920074,
+      "ci95_pp": {
+        "full": [
+          -0.4343048434911942,
+          -0.022179914597124577
+        ],
+        "affected": [
+          -0.9239264255143331,
+          0.0
+        ]
+      }
+    },
+    "b": {
+      "changed_2023q1_rows": 1090,
+      "affected_n": 14765,
+      "mdape_full": 0.34623000000000004,
+      "d_full_pp": -0.016999999999989246,
+      "mdape_affected": 0.4088030888030888,
+      "mdape_A_affected": 0.4125874125874127,
+      "d_affected_pp": -0.37843237843239175,
+      "ci95_pp": {
+        "full": [
+          -0.03590198909404735,
+          0.006343079836853692
+        ],
+        "affected": [
+          -0.5673973526075541,
+          0.024762411049745296
+        ]
+      }
+    },
+    "c": {
+      "changed_2023q1_rows": 110,
+      "affected_n": 6343,
+      "mdape_full": 0.34635781036776003,
+      "d_full_pp": -0.004218963223989736,
+      "mdape_affected": 0.4398489962905092,
+      "mdape_A_affected": 0.4405478170849644,
+      "d_affected_pp": -0.06988207944551572,
+      "ci95_pp": {
+        "full": [
+          -0.0403184518016568,
+          0.0
+        ],
+        "affected": [
+          -0.07373400918115891,
+          0.0
+        ]
+      }
+    },
+    "abc": {
+      "changed_2023q1_rows": 6581,
+      "affected_n": 87934,
+      "mdape_full": 0.34375,
+      "d_full_pp": -0.264999999999993,
+      "mdape_affected": 0.2777777777777778,
+      "mdape_A_affected": 0.2828878751467489,
+      "d_affected_pp": -0.5110097368971112,
+      "ci95_pp": {
+        "full": [
+          -0.4496197422206887,
+          -0.03685096372456702
+        ],
+        "affected": [
+          -0.9326928221193498,
+          0.0
+        ]
+      }
+    }
+  },
+  "decisions": {
+    "a": "applied",
+    "b": "not applied",
+    "c": "applied"
+  },
+  "final_configuration": {
+    "arm": "ac",
+    "mdape_full": 0.34375,
+    "note": "evaluated once for reporting only (amendment 1, item 11)"
+  }
+}
